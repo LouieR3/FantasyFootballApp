@@ -3,28 +3,29 @@ Week,Category,Player,Count,Pct_of_Category
 4,Undefeated,Derrick Henry,5,38.5%
 4,Undefeated,Kirk Cousins,4,30.8%
 4,Undefeated,Tee Higgins,4,30.8%
+4,Undefeated,Seahawks D/ST,4,30.8%
 4,Undefeated,Kyren Williams,3,23.1%
 4,Undefeated,Chris Olave,3,23.1%
 4,Undefeated,DK Metcalf,3,23.1%
 4,Undefeated,George Kittle,3,23.1%
 4,Undefeated,Josh Jacobs,3,23.1%
 4,Undefeated,Zach Charbonnet,3,23.1%
-4,Undefeated,Bears D/ST,3,23.1%
 4,Undefeated,J.K. Dobbins,3,23.1%
+4,Undefeated,49ers D/ST,3,23.1%
 4,Undefeated,Rome Odunze,3,23.1%
 4,Undefeated,CeeDee Lamb,3,23.1%
 4,Undefeated,Chase Brown,3,23.1%
 4,Undefeated,Jadarian Price,3,23.1%
-4,Undefeated,Seahawks D/ST,3,23.1%
 4,Undefeated,Colston Loveland,2,15.4%
 4,Undefeated,Mike Evans,2,15.4%
 4,Undefeated,Brandon Aubrey,2,15.4%
 4,Undefeated,Travis Kelce,2,15.4%
 4,Undefeated,Keenan Allen,2,15.4%
+4,Undefeated,Bears D/ST,2,15.4%
 4,Undefeated,Malik Nabers,2,15.4%
 4,Undefeated,D'Andre Swift,2,15.4%
 4,Undefeated,Patrick Mahomes,2,15.4%
-4,Undefeated,49ers D/ST,2,15.4%
+4,Undefeated,Chase McLaughlin,2,15.4%
 4,Undefeated,Christian McCaffrey,2,15.4%
 4,Undefeated,Tetairoa McMillan,2,15.4%
 4,Undefeated,Drake Maye,2,15.4%
@@ -38,25 +39,22 @@ Week,Category,Player,Count,Pct_of_Category
 4,Undefeated,Ollie Gordon II,2,15.4%
 4,Undefeated,Bills D/ST,2,15.4%
 4,Undefeated,Christian Watson,2,15.4%
+4,Undefeated,Rams D/ST,2,15.4%
 4,Undefeated,Kaelon Black,2,15.4%
-4,Undefeated,Mark Andrews,2,15.4%
 4,Undefeated,Dallas Goedert,2,15.4%
 4,Undefeated,Kenneth Walker III,2,15.4%
 4,Undefeated,Luther Burden III,2,15.4%
 4,Undefeated,Matthew Stafford,2,15.4%
-4,Undefeated,Aaron Rodgers,2,15.4%
 4,Undefeated,Cameron Dicker,2,15.4%
 4,Undefeated,RJ Harvey,2,15.4%
 4,Undefeated,Xavier Worthy,2,15.4%
-4,Undefeated,Devaughn Vele,2,15.4%
 4,Undefeated,Jonathan Taylor,1,7.7%
-4,Undefeated,Justice Hill,1,7.7%
+4,Undefeated,Cam Ward,1,7.7%
 4,Undefeated,Ashton Jeanty,1,7.7%
 4,Undefeated,Jameson Williams,1,7.7%
 4,Undefeated,Rico Dowdle,1,7.7%
 4,Undefeated,Chris Godwin Jr.,1,7.7%
 4,Undefeated,Juwan Johnson,1,7.7%
-4,Undefeated,Chase McLaughlin,1,7.7%
 4,Undefeated,Deshaun Watson,1,7.7%
 4,Undefeated,Mike Gesicki,1,7.7%
 4,Undefeated,Garrett Wilson,1,7.7%
@@ -78,15 +76,13 @@ Week,Category,Player,Count,Pct_of_Category
 4,Undefeated,Khalil Shakir,1,7.7%
 4,Undefeated,Tyler Bass,1,7.7%
 4,Undefeated,Brock Purdy,1,7.7%
-4,Undefeated,Rams D/ST,1,7.7%
 4,Undefeated,Will Reichard,1,7.7%
 4,Undefeated,Bills Coach,1,7.7%
-4,Undefeated,Bengals D/ST,1,7.7%
-4,Undefeated,Xavier Hutchinson,1,7.7%
+4,Undefeated,Mark Andrews,1,7.7%
+4,Undefeated,Mac Jones,1,7.7%
 4,Undefeated,Omarion Hampton,1,7.7%
 4,Undefeated,Josh Allen,1,7.7%
 4,Undefeated,Cam Skattebo,1,7.7%
-4,Undefeated,Alec Pierce,1,7.7%
 4,Undefeated,Jaylen Warren,1,7.7%
 4,Undefeated,Matthew Golden,1,7.7%
 4,Undefeated,Stefon Diggs,1,7.7%
@@ -101,12 +97,12 @@ Week,Category,Player,Count,Pct_of_Category
 4,Undefeated,Tyler Allgeier,1,7.7%
 4,Undefeated,Chris Boswell,1,7.7%
 4,Undefeated,Emmett Johnson,1,7.7%
+4,Undefeated,Sam Darnold,1,7.7%
 4,Undefeated,Ja'Marr Chase,1,7.7%
 4,Undefeated,Drake London,1,7.7%
 4,Undefeated,Jeremiyah Love,1,7.7%
 4,Undefeated,Dak Prescott,1,7.7%
 4,Undefeated,Carnell Tate,1,7.7%
-4,Undefeated,Ravens D/ST,1,7.7%
 4,Undefeated,Drew Stevens,1,7.7%
 4,Undefeated,Bryce Young,1,7.7%
 4,Undefeated,David Montgomery,1,7.7%
@@ -118,6 +114,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Undefeated,Eddy Pineiro,1,7.7%
 4,Undefeated,Audric Estime,1,7.7%
 4,Undefeated,DJ Moore,1,7.7%
+4,Undefeated,Devaughn Vele,1,7.7%
 4,Undefeated,Zach Ertz,1,7.7%
 4,Undefeated,Pat Freiermuth,1,7.7%
 4,Undefeated,Jordan Mason,1,7.7%
@@ -125,17 +122,18 @@ Week,Category,Player,Count,Pct_of_Category
 4,Undefeated,Davante Adams,1,7.7%
 4,Undefeated,Harold Fannin Jr.,1,7.7%
 4,Undefeated,Alvin Kamara,1,7.7%
-4,Undefeated,Matt Gay,1,7.7%
 4,Undefeated,Packers D/ST,1,7.7%
 4,Undefeated,Konata Mumpfield,1,7.7%
 4,Undefeated,Buccaneers D/ST,1,7.7%
 4,Undefeated,Wil Lutz,1,7.7%
+4,Undefeated,Josh Cameron,1,7.7%
+4,Undefeated,Geno Smith,1,7.7%
 4,Undefeated,Amon-Ra St. Brown,1,7.7%
 4,Undefeated,George Pickens,1,7.7%
 4,Undefeated,Jordan Addison,1,7.7%
 4,Undefeated,Dominic Zvada,1,7.7%
-4,Undefeated,Chiefs D/ST,1,7.7%
-4,Winless,Puka Nacua,3,25.0%
+4,Undefeated,Giants D/ST,1,7.7%
+4,Undefeated,Brian Thomas Jr.,1,7.7%
 4,Winless,Josh Downs,3,25.0%
 4,Winless,Jordan Mason,3,25.0%
 4,Winless,Cameron Dicker,3,25.0%
@@ -146,18 +144,17 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Justin Jefferson,3,25.0%
 4,Winless,Bo Nix,3,25.0%
 4,Winless,Saquon Barkley,3,25.0%
+4,Winless,Puka Nacua,2,16.7%
 4,Winless,DeVonta Smith,2,16.7%
 4,Winless,Jayden Daniels,2,16.7%
 4,Winless,Kenny Gainwell,2,16.7%
 4,Winless,Woody Marks,2,16.7%
 4,Winless,Dalton Schultz,2,16.7%
-4,Winless,Bills D/ST,2,16.7%
 4,Winless,Courtland Sutton,2,16.7%
 4,Winless,A.J. Brown,2,16.7%
 4,Winless,George Kittle,2,16.7%
 4,Winless,C.J. Stroud,2,16.7%
 4,Winless,Antonio Williams,2,16.7%
-4,Winless,Audric Estime,2,16.7%
 4,Winless,Ja'Marr Chase,2,16.7%
 4,Winless,Trey McBride,2,16.7%
 4,Winless,Rashee Rice,2,16.7%
@@ -174,15 +171,13 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,George Pickens,2,16.7%
 4,Winless,Brandon Aubrey,2,16.7%
 4,Winless,Dallas Goedert,2,16.7%
-4,Winless,J.K. Dobbins,2,16.7%
+4,Winless,Trevor Lawrence,2,16.7%
 4,Winless,Alvin Kamara,2,16.7%
-4,Winless,Chiefs D/ST,2,16.7%
 4,Winless,DK Metcalf,2,16.7%
 4,Winless,Derrick Henry,2,16.7%
 4,Winless,Jaylen Waddle,2,16.7%
 4,Winless,D'Andre Swift,2,16.7%
 4,Winless,Matthew Golden,2,16.7%
-4,Winless,Kirk Cousins,2,16.7%
 4,Winless,Patrick Mahomes,2,16.7%
 4,Winless,Harrison Butker,2,16.7%
 4,Winless,Travis Etienne Jr.,1,8.3%
@@ -190,6 +185,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Brock Purdy,1,8.3%
 4,Winless,Tyler Allgeier,1,8.3%
 4,Winless,Mark Andrews,1,8.3%
+4,Winless,Chargers D/ST,1,8.3%
 4,Winless,Jonathan Taylor,1,8.3%
 4,Winless,Javonte Williams,1,8.3%
 4,Winless,Ladd McConkey,1,8.3%
@@ -198,6 +194,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Romeo Doubs,1,8.3%
 4,Winless,Kaelon Black,1,8.3%
 4,Winless,Omar Cooper Jr.,1,8.3%
+4,Winless,Audric Estime,1,8.3%
 4,Winless,Jordyn Tyson,1,8.3%
 4,Winless,Bears D/ST,1,8.3%
 4,Winless,Colston Loveland,1,8.3%
@@ -217,7 +214,6 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Darren Waller,1,8.3%
 4,Winless,Chase Brown,1,8.3%
 4,Winless,Kyren Williams,1,8.3%
-4,Winless,Trevor Lawrence,1,8.3%
 4,Winless,Jaylen Warren,1,8.3%
 4,Winless,Wan'Dale Robinson,1,8.3%
 4,Winless,Travis Kelce,1,8.3%
@@ -228,11 +224,13 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Seahawks Coach,1,8.3%
 4,Winless,Jacory Croskey-Merritt,1,8.3%
 4,Winless,Tyler Shough,1,8.3%
+4,Winless,Chiefs D/ST,1,8.3%
 4,Winless,Vikings Coach,1,8.3%
 4,Winless,Zay Flowers,1,8.3%
+4,Winless,J.K. Dobbins,1,8.3%
 4,Winless,Emanuel Wilson,1,8.3%
-4,Winless,Aaron Rodgers,1,8.3%
 4,Winless,Michael Penix Jr.,1,8.3%
+4,Winless,Tommy DeVito,1,8.3%
 4,Winless,Texans D/ST,1,8.3%
 4,Winless,Xavier Worthy,1,8.3%
 4,Winless,Denzel Boston,1,8.3%
@@ -240,10 +238,10 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Tank Dell,1,8.3%
 4,Winless,Mack Hollins,1,8.3%
 4,Winless,Kenneth Walker III,1,8.3%
-4,Winless,Rams D/ST,1,8.3%
 4,Winless,Jameson Williams,1,8.3%
 4,Winless,Isaiah Likely,1,8.3%
 4,Winless,Emmett Johnson,1,8.3%
+4,Winless,Commanders D/ST,1,8.3%
 4,Winless,Jaxon Smith-Njigba,1,8.3%
 4,Winless,Cam Skattebo,1,8.3%
 4,Winless,Rome Odunze,1,8.3%
@@ -252,6 +250,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Will Reichard,1,8.3%
 4,Winless,Jonah Coleman,1,8.3%
 4,Winless,Vikings D/ST,1,8.3%
+4,Winless,Kirk Cousins,1,8.3%
 4,Winless,Brock Bowers,1,8.3%
 4,Winless,Parker Washington,1,8.3%
 4,Winless,Alec Pierce,1,8.3%
@@ -260,6 +259,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Deshaun Watson,1,8.3%
 4,Winless,Jets D/ST,1,8.3%
 4,Winless,Chig Okonkwo,1,8.3%
+4,Winless,Jauan Jennings,1,8.3%
 4,Winless,Garrett Wilson,1,8.3%
 4,Winless,Quinshon Judkins,1,8.3%
 4,Winless,Carnell Tate,1,8.3%
@@ -268,6 +268,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Winless,Kyle Pitts Sr.,1,8.3%
 4,Winless,Matt Gay,1,8.3%
 4,Winless,Corey Kiner,1,8.3%
+4,Winless,Bills D/ST,1,8.3%
 4,1st,David Montgomery,3,27.3%
 4,1st,Dak Prescott,3,27.3%
 4,1st,Jaxon Smith-Njigba,2,18.2%
@@ -324,13 +325,12 @@ Week,Category,Player,Count,Pct_of_Category
 4,1st,Chiefs D/ST,1,9.1%
 4,1st,Jordyn Tyson,1,9.1%
 4,1st,Saquon Barkley,1,9.1%
-4,1st,Tyler Warren,1,9.1%
 4,1st,Courtland Sutton,1,9.1%
 4,1st,Mike Evans,1,9.1%
-4,1st,Spencer Shrader,1,9.1%
-4,1st,Ollie Gordon II,1,9.1%
-4,1st,Xavier Hutchinson,1,9.1%
 4,1st,Bears D/ST,1,9.1%
+4,1st,Harold Fannin Jr.,1,9.1%
+4,1st,Jason Sanders,1,9.1%
+4,1st,Ollie Gordon II,1,9.1%
 4,1st,Mark Andrews,1,9.1%
 4,1st,Matthew Stafford,1,9.1%
 4,1st,J.K. Dobbins,1,9.1%
@@ -351,15 +351,16 @@ Week,Category,Player,Count,Pct_of_Category
 4,1st,Steelers D/ST,1,9.1%
 4,1st,Xavier Worthy,1,9.1%
 4,1st,Cameron Dicker,1,9.1%
+4,1st,Fernando Mendoza,1,9.1%
 4,1st,Kyren Williams,1,9.1%
 4,1st,Tee Higgins,1,9.1%
 4,1st,Chuba Hubbard,1,9.1%
-4,1st,Tyjae Spears,1,9.1%
 4,1st,Isiah Pacheco,1,9.1%
 4,1st,Patriots D/ST,1,9.1%
 4,1st,Kirk Cousins,1,9.1%
 4,1st,DeMario Douglas,1,9.1%
 4,1st,Cowboys D/ST,1,9.1%
+4,1st,Bam Knight,1,9.1%
 4,1st,Drake London,1,9.1%
 4,1st,D'Andre Swift,1,9.1%
 4,1st,Christian Watson,1,9.1%
@@ -372,7 +373,6 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Jared Goff,4,28.6%
 4,Last,Rashee Rice,3,21.4%
 4,Last,Ollie Gordon II,3,21.4%
-4,Last,Rico Dowdle,3,21.4%
 4,Last,Garrett Wilson,3,21.4%
 4,Last,Jaylen Waddle,3,21.4%
 4,Last,David Montgomery,3,21.4%
@@ -386,7 +386,8 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Dallas Goedert,2,14.3%
 4,Last,Steelers D/ST,2,14.3%
 4,Last,Alec Pierce,2,14.3%
-4,Last,Dalton Schultz,2,14.3%
+4,Last,Deebo Samuel Sr.,2,14.3%
+4,Last,Chig Okonkwo,2,14.3%
 4,Last,Puka Nacua,2,14.3%
 4,Last,Marvin Harrison Jr.,2,14.3%
 4,Last,Justin Herbert,2,14.3%
@@ -394,18 +395,18 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Tyler Loop,2,14.3%
 4,Last,Chase Brown,2,14.3%
 4,Last,Jordan Love,2,14.3%
-4,Last,A.J. Brown,2,14.3%
 4,Last,Travis Etienne Jr.,2,14.3%
 4,Last,Travis Kelce,2,14.3%
+4,Last,Rico Dowdle,2,14.3%
 4,Last,Amon-Ra St. Brown,2,14.3%
 4,Last,Stefon Diggs,2,14.3%
 4,Last,Tyler Shough,2,14.3%
 4,Last,Kirk Cousins,2,14.3%
 4,Last,Malik Nabers,2,14.3%
 4,Last,Colston Loveland,2,14.3%
-4,Last,DJ Moore,2,14.3%
 4,Last,Josh Jacobs,2,14.3%
 4,Last,Ka'imi Fairbairn,2,14.3%
+4,Last,Nico Collins,2,14.3%
 4,Last,Bo Nix,2,14.3%
 4,Last,Tyler Allgeier,2,14.3%
 4,Last,Seahawks D/ST,1,7.1%
@@ -413,17 +414,17 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Braelon Allen,1,7.1%
 4,Last,Will Reichard,1,7.1%
 4,Last,Omar Cooper Jr.,1,7.1%
-4,Last,Broncos D/ST,1,7.1%
 4,Last,Makai Lemon,1,7.1%
+4,Last,Giants D/ST,1,7.1%
+4,Last,Josh Cameron,1,7.1%
 4,Last,Jaxon Smith-Njigba,1,7.1%
-4,Last,Jeremiyah Love,1,7.1%
 4,Last,Jalen Hurts,1,7.1%
 4,Last,Cam Skattebo,1,7.1%
 4,Last,Rhamondre Stevenson,1,7.1%
-4,Last,Michael Wilson,1,7.1%
-4,Last,Chase McLaughlin,1,7.1%
-4,Last,Pat Freiermuth,1,7.1%
 4,Last,Xavier Worthy,1,7.1%
+4,Last,Justice Hill,1,7.1%
+4,Last,T.J. Hockenson,1,7.1%
+4,Last,Andre Szmyt,1,7.1%
 4,Last,Omarion Hampton,1,7.1%
 4,Last,Kyren Williams,1,7.1%
 4,Last,Sam LaPorta,1,7.1%
@@ -441,7 +442,8 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Jason Myers,1,7.1%
 4,Last,Chris Godwin Jr.,1,7.1%
 4,Last,Rashid Shaheed,1,7.1%
-4,Last,Tyjae Spears,1,7.1%
+4,Last,Caleb Douglas,1,7.1%
+4,Last,A.J. Brown,1,7.1%
 4,Last,Jake Elliott,1,7.1%
 4,Last,Antonio Williams,1,7.1%
 4,Last,Brenton Strange,1,7.1%
@@ -452,6 +454,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Quentin Johnston,1,7.1%
 4,Last,Jalen Coker,1,7.1%
 4,Last,Browns D/ST,1,7.1%
+4,Last,Dalton Schultz,1,7.1%
 4,Last,Malik Washington,1,7.1%
 4,Last,Spencer Shrader,1,7.1%
 4,Last,Breece Hall,1,7.1%
@@ -459,6 +462,7 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Vikings D/ST,1,7.1%
 4,Last,Zach Charbonnet,1,7.1%
 4,Last,Caleb Williams,1,7.1%
+4,Last,Chris Rodriguez Jr.,1,7.1%
 4,Last,Josh Allen,1,7.1%
 4,Last,Quinshon Judkins,1,7.1%
 4,Last,Jakobi Meyers,1,7.1%
@@ -471,13 +475,11 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Emeka Egbuka,1,7.1%
 4,Last,Brock Bowers,1,7.1%
 4,Last,Jaylen Warren,1,7.1%
-4,Last,Denzel Boston,1,7.1%
 4,Last,Emmett Johnson,1,7.1%
 4,Last,Jordyn Tyson,1,7.1%
 4,Last,Buccaneers D/ST,1,7.1%
-4,Last,Chig Okonkwo,1,7.1%
+4,Last,KC Concepcion,1,7.1%
 4,Last,Ja'Marr Chase,1,7.1%
-4,Last,Nico Collins,1,7.1%
 4,Last,Tyler Warren,1,7.1%
 4,Last,Kenny Gainwell,1,7.1%
 4,Last,Jaxson Dart,1,7.1%
@@ -490,12 +492,12 @@ Week,Category,Player,Count,Pct_of_Category
 4,Last,Ryan Flournoy,1,7.1%
 4,Last,Tetairoa McMillan,1,7.1%
 4,Last,Lamar Jackson,1,7.1%
-4,Last,J.K. Dobbins,1,7.1%
+4,Last,DJ Moore,1,7.1%
 4,Last,Tony Pollard,1,7.1%
 4,Last,Isaiah Likely,1,7.1%
-4,Last,Deebo Samuel Sr.,1,7.1%
 4,Last,Bears D/ST,1,7.1%
 4,Last,DeMario Douglas,1,7.1%
 4,Last,Tyler Bass,1,7.1%
 4,Last,Xavier Hutchinson,1,7.1%
 4,Last,Tank Dell,1,7.1%
+4,Last,Cam Ward,1,7.1%

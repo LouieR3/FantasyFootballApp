@@ -5,7 +5,6 @@ Week,Category,Player,Count,Pct_of_Category
 10,Undefeated,Tetairoa McMillan,1,100.0%
 10,Undefeated,Cam Skattebo,1,100.0%
 10,Undefeated,Colston Loveland,1,100.0%
-10,Undefeated,Alec Pierce,1,100.0%
 10,Undefeated,Jaylen Warren,1,100.0%
 10,Undefeated,Matthew Golden,1,100.0%
 10,Undefeated,Dallas Goedert,1,100.0%
@@ -38,7 +37,6 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Cam Little,4,23.5%
 10,1st,Vikings D/ST,4,23.5%
 10,1st,Kenneth Walker III,4,23.5%
-10,1st,Jordyn Tyson,4,23.5%
 10,1st,C.J. Stroud,4,23.5%
 10,1st,Brock Bowers,4,23.5%
 10,1st,Luther Burden III,4,23.5%
@@ -53,14 +51,16 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Travis Etienne Jr.,3,17.6%
 10,1st,Carnell Tate,3,17.6%
 10,1st,Josh Jacobs,3,17.6%
+10,1st,Jordyn Tyson,3,17.6%
 10,1st,Christian McCaffrey,3,17.6%
 10,1st,Tee Higgins,3,17.6%
+10,1st,Seahawks D/ST,3,17.6%
 10,1st,Lamar Jackson,3,17.6%
 10,1st,Tony Pollard,3,17.6%
 10,1st,Texans D/ST,3,17.6%
-10,1st,Bears D/ST,3,17.6%
 10,1st,Nico Collins,2,11.8%
 10,1st,Jacory Croskey-Merritt,2,11.8%
+10,1st,Jalen Coker,2,11.8%
 10,1st,Chig Okonkwo,2,11.8%
 10,1st,Matthew Golden,2,11.8%
 10,1st,Brenton Strange,2,11.8%
@@ -70,13 +70,12 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Jayden Daniels,2,11.8%
 10,1st,Chase Brown,2,11.8%
 10,1st,D'Andre Swift,2,11.8%
+10,1st,Rams D/ST,2,11.8%
 10,1st,Will Reichard,2,11.8%
 10,1st,Kirk Cousins,2,11.8%
-10,1st,Mark Andrews,2,11.8%
 10,1st,Trey McBride,2,11.8%
 10,1st,Emeka Egbuka,2,11.8%
 10,1st,Jakobi Meyers,2,11.8%
-10,1st,Seahawks D/ST,2,11.8%
 10,1st,Keenan Allen,2,11.8%
 10,1st,Ka'imi Fairbairn,2,11.8%
 10,1st,Matthew Stafford,2,11.8%
@@ -92,7 +91,6 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Breece Hall,1,5.9%
 10,1st,Bucky Irving,1,5.9%
 10,1st,Alec Pierce,1,5.9%
-10,1st,Jalen Coker,1,5.9%
 10,1st,Panthers D/ST,1,5.9%
 10,1st,Caleb Douglas,1,5.9%
 10,1st,Seth McGowan,1,5.9%
@@ -109,11 +107,10 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Jadarian Price,1,5.9%
 10,1st,George Kittle,1,5.9%
 10,1st,Christian Watson,1,5.9%
-10,1st,Rams D/ST,1,5.9%
 10,1st,Bills Coach,1,5.9%
-10,1st,Bengals D/ST,1,5.9%
 10,1st,Kaelon Black,1,5.9%
-10,1st,Xavier Hutchinson,1,5.9%
+10,1st,Mark Andrews,1,5.9%
+10,1st,Mac Jones,1,5.9%
 10,1st,Michael Pittman Jr.,1,5.9%
 10,1st,Woody Marks,1,5.9%
 10,1st,Chiefs D/ST,1,5.9%
@@ -123,21 +120,20 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Germie Bernard,1,5.9%
 10,1st,Malachi Fields,1,5.9%
 10,1st,Tyler Bass,1,5.9%
-10,1st,Myles Price,1,5.9%
 10,1st,Bijan Robinson,1,5.9%
 10,1st,A.J. Brown,1,5.9%
 10,1st,DJ Moore,1,5.9%
 10,1st,Patrick Mahomes,1,5.9%
 10,1st,T.J. Hockenson,1,5.9%
 10,1st,Jason Sanders,1,5.9%
+10,1st,Buccaneers D/ST,1,5.9%
 10,1st,Rhamondre Stevenson,1,5.9%
 10,1st,Dalton Kincaid,1,5.9%
 10,1st,Ollie Gordon II,1,5.9%
 10,1st,Tyler Allgeier,1,5.9%
 10,1st,Chris Boswell,1,5.9%
-10,1st,Aaron Rodgers,1,5.9%
+10,1st,Sam Darnold,1,5.9%
 10,1st,Justin Jefferson,1,5.9%
-10,1st,Michael Wilson,1,5.9%
 10,1st,Cam Skattebo,1,5.9%
 10,1st,Omarion Hampton,1,5.9%
 10,1st,Puka Nacua,1,5.9%
@@ -145,27 +141,30 @@ Week,Category,Player,Count,Pct_of_Category
 10,1st,Deebo Samuel Sr.,1,5.9%
 10,1st,Alvin Kamara,1,5.9%
 10,1st,Tucker Kraft,1,5.9%
+10,1st,Mike Gesicki,1,5.9%
 10,1st,CeeDee Lamb,1,5.9%
 10,1st,Quinshon Judkins,1,5.9%
 10,1st,Tyler Warren,1,5.9%
 10,1st,Dominic Zvada,1,5.9%
 10,1st,Kyren Williams,1,5.9%
 10,1st,Dak Prescott,1,5.9%
-10,1st,Tyjae Spears,1,5.9%
 10,1st,Isiah Pacheco,1,5.9%
 10,1st,Patriots D/ST,1,5.9%
 10,1st,DeMario Douglas,1,5.9%
 10,1st,Elijah Mitchell,1,5.9%
 10,1st,Cowboys D/ST,1,5.9%
+10,1st,Bam Knight,1,5.9%
 10,1st,Ashton Jeanty,1,5.9%
 10,1st,Jameson Williams,1,5.9%
 10,1st,Marvin Harrison Jr.,1,5.9%
 10,1st,Caleb Williams,1,5.9%
 10,1st,Rachaad White,1,5.9%
 10,1st,Denzel Boston,1,5.9%
+10,1st,Bears D/ST,1,5.9%
 10,1st,Ja'Marr Chase,1,5.9%
 10,1st,Mike Evans,1,5.9%
 10,1st,Jaguars D/ST,1,5.9%
+10,1st,Chris Rodriguez Jr.,1,5.9%
 10,Last,Ollie Gordon II,4,25.0%
 10,Last,Garrett Wilson,4,25.0%
 10,Last,Jaylen Waddle,4,25.0%
@@ -173,10 +172,8 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Justin Jefferson,3,18.8%
 10,Last,Rashee Rice,3,18.8%
 10,Last,Patrick Mahomes,3,18.8%
-10,Last,Rico Dowdle,3,18.8%
-10,Last,Dalton Schultz,3,18.8%
-10,Last,Pat Freiermuth,3,18.8%
 10,Last,Xavier Worthy,3,18.8%
+10,Last,Deebo Samuel Sr.,3,18.8%
 10,Last,David Montgomery,3,18.8%
 10,Last,Jonathan Taylor,3,18.8%
 10,Last,Davante Adams,3,18.8%
@@ -187,7 +184,6 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Jonah Coleman,2,12.5%
 10,Last,Will Reichard,2,12.5%
 10,Last,Dallas Goedert,2,12.5%
-10,Last,Broncos D/ST,2,12.5%
 10,Last,Makai Lemon,2,12.5%
 10,Last,Jaxon Smith-Njigba,2,12.5%
 10,Last,Cam Skattebo,2,12.5%
@@ -195,19 +191,23 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Steelers D/ST,2,12.5%
 10,Last,Alec Pierce,2,12.5%
 10,Last,Jared Goff,2,12.5%
+10,Last,T.J. Hockenson,2,12.5%
 10,Last,Justin Herbert,2,12.5%
 10,Last,Woody Marks,2,12.5%
 10,Last,Tyler Loop,2,12.5%
 10,Last,Brock Purdy,2,12.5%
 10,Last,Khalil Shakir,2,12.5%
 10,Last,Bills D/ST,2,12.5%
-10,Last,DeMario Douglas,2,12.5%
+10,Last,Pat Freiermuth,2,12.5%
 10,Last,Matt Gay,2,12.5%
+10,Last,Antonio Williams,2,12.5%
 10,Last,A.J. Brown,2,12.5%
 10,Last,Travis Kelce,2,12.5%
+10,Last,Rico Dowdle,2,12.5%
 10,Last,Saquon Barkley,2,12.5%
 10,Last,Derrick Henry,2,12.5%
 10,Last,Bo Nix,2,12.5%
+10,Last,Dalton Schultz,2,12.5%
 10,Last,C.J. Stroud,2,12.5%
 10,Last,Tank Dell,2,12.5%
 10,Last,Aaron Jones Sr.,2,12.5%
@@ -218,16 +218,17 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Tony Pollard,2,12.5%
 10,Last,Tyler Bass,2,12.5%
 10,Last,Quinshon Judkins,2,12.5%
-10,Last,Deebo Samuel Sr.,2,12.5%
 10,Last,Ladd McConkey,1,6.2%
 10,Last,Seahawks D/ST,1,6.2%
 10,Last,Braelon Allen,1,6.2%
 10,Last,Omar Cooper Jr.,1,6.2%
 10,Last,Kaelon Black,1,6.2%
-10,Last,Jeremiyah Love,1,6.2%
+10,Last,Giants D/ST,1,6.2%
+10,Last,Josh Cameron,1,6.2%
 10,Last,Jalen Hurts,1,6.2%
-10,Last,Michael Wilson,1,6.2%
-10,Last,Chase McLaughlin,1,6.2%
+10,Last,Justice Hill,1,6.2%
+10,Last,Andre Szmyt,1,6.2%
+10,Last,Chig Okonkwo,1,6.2%
 10,Last,Puka Nacua,1,6.2%
 10,Last,Omarion Hampton,1,6.2%
 10,Last,Kyren Williams,1,6.2%
@@ -243,7 +244,6 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Brian Thomas Jr.,1,6.2%
 10,Last,Jordan Addison,1,6.2%
 10,Last,Jake Elliott,1,6.2%
-10,Last,Antonio Williams,1,6.2%
 10,Last,Brenton Strange,1,6.2%
 10,Last,Dominic Zvada,1,6.2%
 10,Last,Carson Wentz,1,6.2%
@@ -264,6 +264,7 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Zay Flowers,1,6.2%
 10,Last,Jason Myers,1,6.2%
 10,Last,Matthew Stafford,1,6.2%
+10,Last,Broncos D/ST,1,6.2%
 10,Last,Malik Nabers,1,6.2%
 10,Last,Jakobi Meyers,1,6.2%
 10,Last,Juwan Johnson,1,6.2%
@@ -275,7 +276,6 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,DK Metcalf,1,6.2%
 10,Last,Matthew Golden,1,6.2%
 10,Last,Harrison Butker,1,6.2%
-10,Last,T.J. Hockenson,1,6.2%
 10,Last,Bryce Young,1,6.2%
 10,Last,Alvin Kamara,1,6.2%
 10,Last,Vikings D/ST,1,6.2%
@@ -297,8 +297,9 @@ Week,Category,Player,Count,Pct_of_Category
 10,Last,Colston Loveland,1,6.2%
 10,Last,Lamar Jackson,1,6.2%
 10,Last,DJ Moore,1,6.2%
-10,Last,J.K. Dobbins,1,6.2%
 10,Last,Isaiah Likely,1,6.2%
 10,Last,Bears D/ST,1,6.2%
+10,Last,DeMario Douglas,1,6.2%
 10,Last,Tyler Allgeier,1,6.2%
 10,Last,Xavier Hutchinson,1,6.2%
+10,Last,Cam Ward,1,6.2%

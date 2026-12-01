@@ -58,18 +58,22 @@ LEAGUES = [
          page="1_🎮_EBC_League.py", color="#9467bd", confirmed=True),
 
     # --- Prahlad's ---
+    # No 2026 season - archived (see pages/9_📦_Archived_Leagues.py) rather than
+    # given its own sidebar entry.
     dict(espn_name="0755 Fantasy Football", association="Prahlad - Pennoni Transportation",
          league_id=1339704102, s2="prahlad_s2", swid="prahlad_swid",
-         page="1_🛠️_Pennoni_Transportation.py", color="#8c564b", confirmed=True),
+         page=None, color="#8c564b", confirmed=True),
     dict(espn_name="Game of Yards!", association="Prahlad - friends",
          league_id=1781851, s2="prahlad_s2", swid="prahlad_swid",
          page="3_🧑‍🤝‍🧑_Prahlad_Friends_League.py", color="#e377c2", confirmed=True),
     dict(espn_name="Brown Munde", association="Prahlad - Brown Munde",
          league_id=367134149, s2="prahlad_s2", swid="prahlad_swid",
          page="3_🧑‍🤝‍🧑_Brown_Munde.py", color="#7f7f7f", confirmed=True),
+    # No 2026 season (last played 2024) - archived (see
+    # pages/9_📦_Archived_Leagues.py) rather than given its own sidebar entry.
     dict(espn_name="Turf On Grade 2.0", association="Prahlad - Turf On Grade",
          league_id=1242265374, s2="turf_s2", swid="prahlad_swid",
-         page="4_🧑‍🤝‍🧑_Turf_On_Grade.py", color="#bcbd22", confirmed=True),
+         page=None, color="#bcbd22", confirmed=True),
 
     # --- friends' leagues ---
     dict(espn_name="THE BEST OF THE BEST", association="Las league",

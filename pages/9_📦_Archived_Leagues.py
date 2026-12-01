@@ -24,39 +24,36 @@ def app():
     st.header('📦 Archived Leagues')
     st.write("Completed seasons from past years. Select a league to view its full history.")
 
-    # Find all archived league files (2025 only, no 2026)
-    all_files = glob.glob(f"{LEAGUES_DIR}/*.xlsx")
-    archived_leagues = {}
+    CURRENT_YEAR = 2026
 
+    # A league is "archived" once its most recent workbook on disk predates the
+    # current season - whether that's last year (one season off) or several
+    # years ago (Turf On Grade hasn't had a workbook since 2024). All of that
+    # league's seasons on file are then selectable here, not just its last one.
+    all_files = glob.glob(f"{LEAGUES_DIR}/*.xlsx")
+    seasons_by_league = {}
     for file_path in all_files:
         file_name = Path(file_path).stem  # Remove .xlsx
         parts = file_name.rsplit(' ', 1)
+        if len(parts) != 2:
+            continue
+        league_name, year = parts
+        try:
+            year = int(year)
+        except ValueError:
+            continue
+        seasons_by_league.setdefault(league_name, []).append(year)
 
-        if len(parts) == 2:
-            league_name, year = parts[0], parts[1]
-
-            # Check if this league has ONLY 2025 data (archived)
-            has_2025 = any(f"{league_name} 2025" in f for f in all_files)
-            has_2026 = any(f"{league_name} 2026" in f for f in all_files)
-
-            if has_2025 and not has_2026:
-                if league_name not in archived_leagues:
-                    archived_leagues[league_name] = []
-                try:
-                    archived_leagues[league_name].append(int(year))
-                except ValueError:
-                    pass
-
-    # Sort by league name
+    archived_leagues = {
+        league_name: sorted(years)
+        for league_name, years in seasons_by_league.items()
+        if max(years) < CURRENT_YEAR
+    }
     archived_leagues = dict(sorted(archived_leagues.items()))
 
     if not archived_leagues:
         st.info("No archived leagues found. All leagues have current season data!")
         return
-
-    # Exclude leagues that have current season data
-    archived_leagues = {k: v for k, v in archived_leagues.items()
-                       if k not in ["Family Fantasy", "Family League", "0755 Fantasy Football"]}
 
     # Create dropdown options: "League Name (Year)"
     options = []
