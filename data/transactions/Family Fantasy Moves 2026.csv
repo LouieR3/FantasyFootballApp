@@ -257,11 +257,38 @@ Family Fantasy,2026,11,DROP,Corey Kiner,RB,Ragebaiters,(FA),{6056B364-2BEC-43D7-
 Family Fantasy,2026,11,DROP,Commanders D/ST,D/ST,Ragebaiters,(FA),{6056B364-2BEC-43D7-A948-C08055FA2C5F},0,activity
 Family Fantasy,2026,11,DROP,TreVeyon Henderson,RB,Noah's Nifty Team,(FA),{1E5A87BE-D42B-42B4-AEE2-BF58906E728D},0,snapshot
 Family Fantasy,2026,12,ADD,Commanders D/ST,D/ST,(FA),Jackson's Scary Team,{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
-Family Fantasy,2026,12,ADD,Joe Milton,QB,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
-Family Fantasy,2026,12,ADD,Justice Hill,RB,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
-Family Fantasy,2026,12,ADD,Jacory Croskey-Merritt,RB,(FA),Big Bosh Bashers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
-Family Fantasy,2026,12,DROP,Ravens D/ST,D/ST,Jackson's Scary Team,(FA),{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
-Family Fantasy,2026,12,DROP,Keenan Allen,WR,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
-Family Fantasy,2026,12,DROP,Drew Lock,QB,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
-Family Fantasy,2026,12,DROP,Jets D/ST,D/ST,Big Bosh Bashers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
-Family Fantasy,2026,12,DROP,Dawson Knox,TE,Big Bosh Bashers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Family Fantasy,2026,12,ADD,Joe Milton III,QB,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,snapshot
+Family Fantasy,2026,12,ADD,Justice Hill,RB,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,snapshot
+Family Fantasy,2026,12,ADD,Jacory Croskey-Merritt,RB,(FA),Big Bosh Bashers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
+Family Fantasy,2026,12,DROP,Ravens D/ST,D/ST,Jackson's Scary Team,(FA),{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,snapshot
+Family Fantasy,2026,12,DROP,Keenan Allen,WR,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,snapshot
+Family Fantasy,2026,12,DROP,Drew Lock,QB,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,snapshot
+Family Fantasy,2026,12,DROP,Jets D/ST,D/ST,Big Bosh Bashers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
+Family Fantasy,2026,12,DROP,Dawson Knox,TE,Big Bosh Bashers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
+Family Fantasy,2026,13,ADD,Sam Darnold,QB,(FA),Jackson's Scary Team,{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
+Family Fantasy,2026,13,ADD,Cade Otton,TE,(FA),Jackson's Scary Team,{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
+Family Fantasy,2026,13,ADD,Malachi Fields,WR,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,ADD,AJ Barner,TE,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,ADD,Devin Singletary,RB,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,ADD,Keenan Allen,WR,(FA),ICSquirrels,{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,ADD,Eagles D/ST,D/ST,(FA),Ragebaiters,{6056B364-2BEC-43D7-A948-C08055FA2C5F},0,activity
+Family Fantasy,2026,13,ADD,Emanuel Wilson,RB,(FA),Noah's Nifty Team,{1E5A87BE-D42B-42B4-AEE2-BF58906E728D},0,activity
+Family Fantasy,2026,13,ADD,Buccaneers D/ST,D/ST,(FA),Flacillionares,{3D72D476-8F54-423D-B1C0-E9E2C3274EEC},0,activity
+Family Fantasy,2026,13,ADD,Drew Stevens,K,(FA),Flacillionares,{3D72D476-8F54-423D-B1C0-E9E2C3274EEC},0,activity
+Family Fantasy,2026,13,ADD,Woody Marks,RB,Big Bosh Bashers,Flacillionares,{3D72D476-8F54-423D-B1C0-E9E2C3274EEC},0,activity
+Family Fantasy,2026,13,ADD,Bengals D/ST,D/ST,(FA),Big Bosh Bashers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Family Fantasy,2026,13,ADD,Chris Rodriguez Jr.,RB,(FA),Big Bosh Bashers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Family Fantasy,2026,13,ADD,Packers D/ST,D/ST,(FA),Your Mom,{F1F84656-65C6-418D-85EB-A941DF949C09},0,activity
+Family Fantasy,2026,13,ADD,Josh Cameron,WR,(FA),Your Mom,{F1F84656-65C6-418D-85EB-A941DF949C09},0,activity
+Family Fantasy,2026,13,DROP,Mack Hollins,WR,Jackson's Scary Team,(FA),{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
+Family Fantasy,2026,13,DROP,Michael Wilson,WR,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,DROP,Tank Dell,WR,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,DROP,Cam Ward,QB,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,DROP,Xavier Hutchinson,WR,ICSquirrels,(FA),{88877912-82AE-408B-9AD4-17D54F48BACA},0,activity
+Family Fantasy,2026,13,DROP,Bears D/ST,D/ST,Ragebaiters,(FA),{6056B364-2BEC-43D7-A948-C08055FA2C5F},0,activity
+Family Fantasy,2026,13,DROP,Rams D/ST,D/ST,Big Bosh Bashers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Family Fantasy,2026,13,DROP,Jadarian Price,RB,Flacillionares,(FA),{3D72D476-8F54-423D-B1C0-E9E2C3274EEC},0,activity
+Family Fantasy,2026,13,DROP,Kenny Gainwell,RB,Flacillionares,(FA),{3D72D476-8F54-423D-B1C0-E9E2C3274EEC},0,activity
+Family Fantasy,2026,13,DROP,Lions D/ST,D/ST,Flacillionares,(FA),{3D72D476-8F54-423D-B1C0-E9E2C3274EEC},0,activity
+Family Fantasy,2026,13,DROP,Chiefs D/ST,D/ST,Your Mom,(FA),{F1F84656-65C6-418D-85EB-A941DF949C09},0,activity
+Family Fantasy,2026,13,DROP,Chris Boswell,K,Your Mom,(FA),{F1F84656-65C6-418D-85EB-A941DF949C09},0,activity

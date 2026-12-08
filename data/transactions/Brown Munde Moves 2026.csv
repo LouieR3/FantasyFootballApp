@@ -199,29 +199,53 @@ Brown Munde,2026,11,DROP,Browns D/ST,D/ST,Team Padodara,(FA),{1821880B-3A19-4F7F
 Brown Munde,2026,11,DROP,Ravens D/ST,D/ST,BurgerBoyz,(FA),{CFED3745-01A7-4D35-B869-DD322FB8CCE1},0,snapshot
 Brown Munde,2026,11,DROP,Drake Maye,QB,Bhals,(FA),{0E22E7FC-569B-49C8-A313-22E034A6865F},0,snapshot
 Brown Munde,2026,11,DROP,Kyle Pitts Sr.,TE,Bhals,(FA),{0E22E7FC-569B-49C8-A313-22E034A6865F},0,snapshot
-Brown Munde,2026,12,ADD,Caleb Douglas,WR,(FA),Hark,{8BF15A87-7793-43C2-B15A-87779313C26A},0,activity
-Brown Munde,2026,12,ADD,Antonio Williams,WR,(FA),NoHalfSends,{6A39F767-40D1-4825-B0A7-1D20433A3184},0,activity
-Brown Munde,2026,12,ADD,Fernando Mendoza,QB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
-Brown Munde,2026,12,ADD,Justice Hill,RB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
-Brown Munde,2026,12,ADD,Commanders D/ST,D/ST,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,ADD,Andre Szmyt,K,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,ADD,Kyle Pitts Sr.,TE,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,ADD,Chris Rodriguez Jr.,RB,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,ADD,Giants D/ST,D/ST,(FA),Team BB,{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,activity
-Brown Munde,2026,12,ADD,Chris Boswell,K,(FA),Team BB,{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,activity
-Brown Munde,2026,12,ADD,Deshaun Watson,QB,(FA),Team Padodara,{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
-Brown Munde,2026,12,ADD,Chargers D/ST,D/ST,(FA),Team Padodara,{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
-Brown Munde,2026,12,DROP,Tank Dell,WR,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
-Brown Munde,2026,12,DROP,Buccaneers D/ST,D/ST,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
-Brown Munde,2026,12,DROP,Steelers D/ST,D/ST,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,DROP,Kenny Gainwell,RB,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,DROP,Cameron Dicker,K,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,DROP,Hunter Henry,TE,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
-Brown Munde,2026,12,DROP,Tyjae Spears,RB,Hark,(FA),{8BF15A87-7793-43C2-B15A-87779313C26A},0,activity
-Brown Munde,2026,12,DROP,Juwan Johnson,TE,Team BB,(FA),{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,activity
+Brown Munde,2026,12,ADD,Caleb Douglas,WR,(FA),Hark,{8BF15A87-7793-43C2-B15A-87779313C26A},0,snapshot
+Brown Munde,2026,12,ADD,Antonio Williams,WR,(FA),NoHalfSends,{6A39F767-40D1-4825-B0A7-1D20433A3184},0,snapshot
+Brown Munde,2026,12,ADD,Fernando Mendoza,QB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,snapshot
+Brown Munde,2026,12,ADD,Justice Hill,RB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,snapshot
+Brown Munde,2026,12,ADD,Commanders D/ST,D/ST,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,ADD,Andre Szmyt,K,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,ADD,Kyle Pitts Sr.,TE,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,ADD,Chris Rodriguez Jr.,RB,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,ADD,Giants D/ST,D/ST,(FA),Team BB,{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,snapshot
+Brown Munde,2026,12,ADD,Chris Boswell,K,(FA),Team BB,{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,snapshot
+Brown Munde,2026,12,ADD,Deshaun Watson,QB,(FA),Team Padodara,{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,snapshot
+Brown Munde,2026,12,ADD,Chargers D/ST,D/ST,(FA),Team Padodara,{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,snapshot
+Brown Munde,2026,12,DROP,Tank Dell,WR,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,snapshot
+Brown Munde,2026,12,DROP,Buccaneers D/ST,D/ST,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,snapshot
+Brown Munde,2026,12,DROP,Steelers D/ST,D/ST,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,DROP,Kenny Gainwell,RB,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,DROP,Cameron Dicker,K,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,DROP,Hunter Henry,TE,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,snapshot
+Brown Munde,2026,12,DROP,Tyjae Spears,RB,Hark,(FA),{8BF15A87-7793-43C2-B15A-87779313C26A},0,snapshot
+Brown Munde,2026,12,DROP,Juwan Johnson,TE,Team BB,(FA),{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,snapshot
 Brown Munde,2026,12,DROP,Bo Nix,QB,Team BB,(FA),{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,activity
-Brown Munde,2026,12,DROP,DeMario Douglas,WR,NoHalfSends,(FA),{6A39F767-40D1-4825-B0A7-1D20433A3184},0,activity
-Brown Munde,2026,12,DROP,Kaleb Johnson,RB,Still Rollin',(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
-Brown Munde,2026,12,DROP,Alec Pierce,WR,BurgerBoyz,(FA),{CFED3745-01A7-4D35-B869-DD322FB8CCE1},0,activity
-Brown Munde,2026,12,DROP,J.J. McCarthy,QB,Team Padodara,(FA),{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
-Brown Munde,2026,12,DROP,Lions D/ST,D/ST,Team Padodara,(FA),{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
+Brown Munde,2026,12,DROP,DeMario Douglas,WR,NoHalfSends,(FA),{6A39F767-40D1-4825-B0A7-1D20433A3184},0,snapshot
+Brown Munde,2026,12,DROP,Kaleb Johnson,RB,Still Rollin',(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
+Brown Munde,2026,12,DROP,Alec Pierce,WR,BurgerBoyz,(FA),{CFED3745-01A7-4D35-B869-DD322FB8CCE1},0,snapshot
+Brown Munde,2026,12,DROP,J.J. McCarthy,QB,Team Padodara,(FA),{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,snapshot
+Brown Munde,2026,12,DROP,Lions D/ST,D/ST,Team Padodara,(FA),{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,snapshot
+Brown Munde,2026,13,ADD,Dominic Zvada,K,(FA),NoHalfSends,{6A39F767-40D1-4825-B0A7-1D20433A3184},0,activity
+Brown Munde,2026,13,ADD,Jadarian Price,RB,THE BIGMADBLUE,NoHalfSends,{6A39F767-40D1-4825-B0A7-1D20433A3184},0,activity
+Brown Munde,2026,13,ADD,Jake Elliott,K,(FA),BurgerBoyz,{CFED3745-01A7-4D35-B869-DD322FB8CCE1},0,activity
+Brown Munde,2026,13,ADD,Joe Milton III,QB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,ADD,Samaje Perine,RB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,ADD,Devin Singletary,RB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,ADD,Emanuel Wilson,RB,(FA),THE BIGMADBLUE,{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,ADD,Josh Cameron,WR,(FA),Bhals,{0E22E7FC-569B-49C8-A313-22E034A6865F},0,activity
+Brown Munde,2026,13,ADD,Eagles D/ST,D/ST,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
+Brown Munde,2026,13,ADD,Drew Stevens,K,(FA),The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
+Brown Munde,2026,13,ADD,DK Metcalf,WR,Bhals,The Man In Jahmyrror,{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
+Brown Munde,2026,13,ADD,Sam Darnold,QB,(FA),Team Padodara,{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
+Brown Munde,2026,13,ADD,Buccaneers D/ST,D/ST,(FA),Team Padodara,{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
+Brown Munde,2026,13,DROP,Terry McLaurin,WR,NoHalfSends,(FA),{6A39F767-40D1-4825-B0A7-1D20433A3184},0,activity
+Brown Munde,2026,13,DROP,Matt Gay,K,NoHalfSends,(FA),{6A39F767-40D1-4825-B0A7-1D20433A3184},0,activity
+Brown Munde,2026,13,DROP,Rico Dowdle,RB,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,DROP,Alvin Kamara,RB,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,DROP,Fernando Mendoza,QB,THE BIGMADBLUE,(FA),{949FEE5A-4440-43DB-9FEE-5A4440A3DBBC},0,activity
+Brown Munde,2026,13,DROP,KC Concepcion,WR,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
+Brown Munde,2026,13,DROP,Commanders D/ST,D/ST,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
+Brown Munde,2026,13,DROP,Andre Szmyt,K,The Man In Jahmyrror,(FA),{7C5105C9-0740-4E06-AF54-4D5BAF9475AC},0,activity
+Brown Munde,2026,13,DROP,Harrison Butker,K,Team BB,(FA),{5E7FB20B-E820-4BAD-BFB2-0BE820DBADF3},0,activity
+Brown Munde,2026,13,DROP,Chargers D/ST,D/ST,Team Padodara,(FA),{1821880B-3A19-4F7F-8EE2-9DEEC03B465E},0,activity
+Brown Munde,2026,13,DROP,Rachaad White,RB,Still Rollin',(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity

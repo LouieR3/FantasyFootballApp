@@ -271,24 +271,51 @@ BP- Loudoun 2025,2026,11,DROP,Omar Cooper Jr.,WR,Graesser's Golden Receivers,(FA
 BP- Loudoun 2025,2026,11,DROP,Chris Rodriguez Jr.,RB,Graesser's Golden Receivers,(FA),{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,snapshot
 BP- Loudoun 2025,2026,11,DROP,Cade Otton,TE,Sporty Jess,(FA),{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,snapshot
 BP- Loudoun 2025,2026,11,DROP,Saints D/ST,D/ST,Sporty Jess,(FA),{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,snapshot
-BP- Loudoun 2025,2026,12,ADD,Bam Knight,RB,(FA),Team Schottler,{E7CC7F46-F717-486C-97F3-AA57BBB5769A},0,activity
-BP- Loudoun 2025,2026,12,ADD,Omar Cooper Jr.,WR,(FA),Dale's Dangerous Team,{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,activity
-BP- Loudoun 2025,2026,12,ADD,Jauan Jennings,WR,(FA),"Bears, Jags, Foxes, Oh My!",{39E08083-F55A-4B88-BF41-49FD650A38A3},0,activity
-BP- Loudoun 2025,2026,12,ADD,Chase McLaughlin,K,(FA),Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
-BP- Loudoun 2025,2026,12,ADD,Josh Cameron,WR,(FA),Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
-BP- Loudoun 2025,2026,12,ADD,Geno Smith,QB,Sporty Jess,Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
-BP- Loudoun 2025,2026,12,ADD,Giants D/ST,D/ST,(FA),Sporty Jess,{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,activity
-BP- Loudoun 2025,2026,12,ADD,Brandon Aiyuk,WR,(FA),Dave's Dynamos,{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,activity
-BP- Loudoun 2025,2026,12,ADD,Brian Thomas Jr.,WR,(FA),Graesser's Golden Receivers,{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
-BP- Loudoun 2025,2026,12,ADD,Chris Rodriguez Jr.,RB,(FA),Graesser's Golden Receivers,{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
-BP- Loudoun 2025,2026,12,DROP,Tyjae Spears,RB,Team Schottler,(FA),{E7CC7F46-F717-486C-97F3-AA57BBB5769A},0,activity
-BP- Loudoun 2025,2026,12,DROP,Michael Mayer,TE,Dale's Dangerous Team,(FA),{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,activity
-BP- Loudoun 2025,2026,12,DROP,Audric Estime,RB,"Bears, Jags, Foxes, Oh My!",(FA),{39E08083-F55A-4B88-BF41-49FD650A38A3},0,activity
-BP- Loudoun 2025,2026,12,DROP,Matt Gay,K,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
-BP- Loudoun 2025,2026,12,DROP,Aaron Rodgers,QB,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
-BP- Loudoun 2025,2026,12,DROP,Mark Andrews,TE,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
-BP- Loudoun 2025,2026,12,DROP,Austin Ekeler,RB,Dave's Dynamos,(FA),{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,activity
-BP- Loudoun 2025,2026,12,DROP,Chargers D/ST,D/ST,Dave's Dynamos,(FA),{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,activity
+BP- Loudoun 2025,2026,12,ADD,Bam Knight,RB,(FA),Team Schottler,{E7CC7F46-F717-486C-97F3-AA57BBB5769A},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Omar Cooper Jr.,WR,(FA),Dale's Dangerous Team,{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Jauan Jennings,WR,(FA),"Bears, Jags, Foxes, Oh My!",{39E08083-F55A-4B88-BF41-49FD650A38A3},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Chase McLaughlin,K,(FA),Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Josh Cameron,WR,(FA),Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,snapshot
+BP- Loudoun 2025,2026,12,TEAM->TEAM,Geno Smith,QB,Sporty Jess,Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Giants D/ST,D/ST,(FA),Sporty Jess,{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Brandon Aiyuk,WR,(FA),Dave's Dynamos,{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Brian Thomas Jr.,WR,(FA),Graesser's Golden Receivers,{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,snapshot
+BP- Loudoun 2025,2026,12,ADD,Chris Rodriguez Jr.,RB,(FA),Graesser's Golden Receivers,{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Tyjae Spears,RB,Team Schottler,(FA),{E7CC7F46-F717-486C-97F3-AA57BBB5769A},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Michael Mayer,TE,Dale's Dangerous Team,(FA),{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Audric Estime,RB,"Bears, Jags, Foxes, Oh My!",(FA),{39E08083-F55A-4B88-BF41-49FD650A38A3},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Matt Gay,K,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Aaron Rodgers,QB,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Mark Andrews,TE,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Austin Ekeler,RB,Dave's Dynamos,(FA),{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,snapshot
+BP- Loudoun 2025,2026,12,DROP,Chargers D/ST,D/ST,Dave's Dynamos,(FA),{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,snapshot
 BP- Loudoun 2025,2026,12,DROP,Bengals D/ST,D/ST,Graesser's Golden Receivers,(FA),{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
 BP- Loudoun 2025,2026,12,DROP,Roman Wilson,WR,Graesser's Golden Receivers,(FA),{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
 BP- Loudoun 2025,2026,12,DROP,Treylon Burks,WR,Graesser's Golden Receivers,(FA),{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
+BP- Loudoun 2025,2026,13,ADD,Dominic Zvada,K,(FA),"Bears, Jags, Foxes, Oh My!",{39E08083-F55A-4B88-BF41-49FD650A38A3},0,activity
+BP- Loudoun 2025,2026,13,ADD,Lions D/ST,D/ST,(FA),"Bears, Jags, Foxes, Oh My!",{39E08083-F55A-4B88-BF41-49FD650A38A3},0,activity
+BP- Loudoun 2025,2026,13,ADD,Samaje Perine,RB,(FA),Dale's Dangerous Team,{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,activity
+BP- Loudoun 2025,2026,13,ADD,Packers D/ST,D/ST,Tracey Time,Dale's Dangerous Team,{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,activity
+BP- Loudoun 2025,2026,13,ADD,Shedeur Sanders,QB,(FA),Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
+BP- Loudoun 2025,2026,13,ADD,Matt Gay,K,(FA),Tracey Time,{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
+BP- Loudoun 2025,2026,13,ADD,Joe Milton III,QB,(FA),Yahya's Crew,{02235E1C-5112-4E60-B33B-855CF6F17474},0,activity
+BP- Loudoun 2025,2026,13,ADD,Michael Mayer,TE,(FA),Yahya's Crew,{02235E1C-5112-4E60-B33B-855CF6F17474},0,activity
+BP- Loudoun 2025,2026,13,ADD,Drew Stevens,K,(FA),Sporty Jess,{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,activity
+BP- Loudoun 2025,2026,13,ADD,Bengals D/ST,D/ST,(FA),Sporty Jess,{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,activity
+BP- Loudoun 2025,2026,13,ADD,Ameer Abdullah,RB,(FA),Yangblood Bravesheart,{E2B51AC9-D133-4155-B51A-C9D133E155BA},0,activity
+BP- Loudoun 2025,2026,13,ADD,Eagles D/ST,D/ST,(FA),Graesser's Golden Receivers,{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
+BP- Loudoun 2025,2026,13,ADD,Mack Hollins,WR,(FA),Graesser's Golden Receivers,{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
+BP- Loudoun 2025,2026,13,ADD,Jerry Jeudy,WR,(FA),Dave's Dynamos,{2D0A9ED9-7CEF-491E-A06F-8EA650E59725},0,activity
+BP- Loudoun 2025,2026,13,DROP,TreVeyon Henderson,RB,Dale's Dangerous Team,(FA),{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,activity
+BP- Loudoun 2025,2026,13,DROP,A.J. Brown,WR,Dale's Dangerous Team,(FA),{56CFC8FF-F79E-4080-8DB4-22446FAED9DE},0,activity
+BP- Loudoun 2025,2026,13,DROP,Deshaun Watson,QB,"Bears, Jags, Foxes, Oh My!",(FA),{39E08083-F55A-4B88-BF41-49FD650A38A3},0,activity
+BP- Loudoun 2025,2026,13,DROP,Harrison Butker,K,"Bears, Jags, Foxes, Oh My!",(FA),{39E08083-F55A-4B88-BF41-49FD650A38A3},0,activity
+BP- Loudoun 2025,2026,13,DROP,Wil Lutz,K,Tracey Time,(FA),{7620C450-A7B4-4E78-82D4-83946B8B23FC},0,activity
+BP- Loudoun 2025,2026,13,DROP,Jacoby Brissett,QB,Yahya's Crew,(FA),{02235E1C-5112-4E60-B33B-855CF6F17474},0,activity
+BP- Loudoun 2025,2026,13,DROP,Darren Waller,TE,Yahya's Crew,(FA),{02235E1C-5112-4E60-B33B-855CF6F17474},0,activity
+BP- Loudoun 2025,2026,13,DROP,J.K. Dobbins,RB,Yangblood Bravesheart,(FA),{E2B51AC9-D133-4155-B51A-C9D133E155BA},0,activity
+BP- Loudoun 2025,2026,13,DROP,Jonathon Brooks,RB,Sporty Jess,(FA),{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,activity
+BP- Loudoun 2025,2026,13,DROP,Bears D/ST,D/ST,Sporty Jess,(FA),{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,activity
+BP- Loudoun 2025,2026,13,DROP,Giants D/ST,D/ST,Sporty Jess,(FA),{67B61FF5-4A13-4CFA-B61F-F54A13BCFAC4},0,activity
+BP- Loudoun 2025,2026,13,DROP,Jadarian Price,RB,Graesser's Golden Receivers,(FA),{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity
+BP- Loudoun 2025,2026,13,DROP,Brian Thomas Jr.,WR,Graesser's Golden Receivers,(FA),{F8FBCEF4-616F-45CD-BBCE-F4616FE5CD64},0,activity

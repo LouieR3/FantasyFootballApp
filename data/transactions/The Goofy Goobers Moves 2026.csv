@@ -240,22 +240,45 @@ The Goofy Goobers,2026,11,DROP,J.J. McCarthy,QB,Revenge of De Smithy,(FA),{4C1C5
 The Goofy Goobers,2026,11,DROP,Packers D/ST,D/ST,Chum is Fum,(FA),{0133199B-35FB-4A3D-895E-622E61E976F3},0,snapshot
 The Goofy Goobers,2026,11,DROP,Mark Andrews,TE,Knee Chubbs 401(k),(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,snapshot
 The Goofy Goobers,2026,11,DROP,Adonai Mitchell,WR,Wookie Warriors,(FA),{48DD5405-3EC5-4B60-8CF7-01337C5A9438},0,snapshot
-The Goofy Goobers,2026,12,ADD,Antonio Williams,WR,(FA),Fiery Dragons,{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
-The Goofy Goobers,2026,12,ADD,Commanders D/ST,D/ST,(FA),Fiery Dragons,{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
-The Goofy Goobers,2026,12,ADD,Kirk Cousins,QB,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
-The Goofy Goobers,2026,12,ADD,Josh Cameron,WR,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
-The Goofy Goobers,2026,12,ADD,Drew Stevens,K,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
-The Goofy Goobers,2026,12,ADD,Jacory Croskey-Merritt,RB,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
-The Goofy Goobers,2026,12,ADD,Chris Rodriguez Jr.,RB,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
-The Goofy Goobers,2026,12,ADD,Giants D/ST,D/ST,(FA),Knee Chubbs 401(k),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
-The Goofy Goobers,2026,12,ADD,Brian Thomas Jr.,WR,(FA),Knee Chubbs 401(k),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
-The Goofy Goobers,2026,12,ADD,Jordan Mason,RB,(FA),Infinite Blitz,{81BF2CAD-580F-4F0A-A112-DEBABC624798},0,activity
-The Goofy Goobers,2026,12,DROP,Jaylen Waddle,WR,Bands Emeka Dance,(FA),{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
-The Goofy Goobers,2026,12,DROP,Spencer Shrader,K,Bands Emeka Dance,(FA),{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
-The Goofy Goobers,2026,12,DROP,Xavier Worthy,WR,Fiery Dragons,(FA),{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
-The Goofy Goobers,2026,12,DROP,Alvin Kamara,RB,Fiery Dragons,(FA),{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
-The Goofy Goobers,2026,12,DROP,Braelon Allen,RB,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
-The Goofy Goobers,2026,12,DROP,Bo Nix,QB,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
-The Goofy Goobers,2026,12,DROP,Jeremiyah Love,RB,Infinite Blitz,(FA),{81BF2CAD-580F-4F0A-A112-DEBABC624798},0,activity
-The Goofy Goobers,2026,12,DROP,Devaughn Vele,WR,Knee Chubbs 401(k),(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
+The Goofy Goobers,2026,12,ADD,Antonio Williams,WR,(FA),Fiery Dragons,{0BD86400-A403-4212-B484-0E144CEC717B},0,snapshot
+The Goofy Goobers,2026,12,ADD,Commanders D/ST,D/ST,(FA),Fiery Dragons,{0BD86400-A403-4212-B484-0E144CEC717B},0,snapshot
+The Goofy Goobers,2026,12,ADD,Kirk Cousins,QB,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
+The Goofy Goobers,2026,12,ADD,Josh Cameron,WR,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
+The Goofy Goobers,2026,12,ADD,Drew Stevens,K,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,snapshot
+The Goofy Goobers,2026,12,ADD,Jacory Croskey-Merritt,RB,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,snapshot
+The Goofy Goobers,2026,12,ADD,Chris Rodriguez Jr.,RB,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,snapshot
+The Goofy Goobers,2026,12,ADD,Giants D/ST,D/ST,(FA),Knee Chubbs 401(k),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,snapshot
+The Goofy Goobers,2026,12,ADD,Brian Thomas Jr.,WR,(FA),Knee Chubbs 401(k),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,snapshot
+The Goofy Goobers,2026,12,ADD,Jordan Mason,RB,(FA),Infinite Blitz,{81BF2CAD-580F-4F0A-A112-DEBABC624798},0,snapshot
+The Goofy Goobers,2026,12,DROP,Jaylen Waddle,WR,Bands Emeka Dance,(FA),{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,snapshot
+The Goofy Goobers,2026,12,DROP,Spencer Shrader,K,Bands Emeka Dance,(FA),{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,snapshot
+The Goofy Goobers,2026,12,DROP,Xavier Worthy,WR,Fiery Dragons,(FA),{0BD86400-A403-4212-B484-0E144CEC717B},0,snapshot
+The Goofy Goobers,2026,12,DROP,Alvin Kamara,RB,Fiery Dragons,(FA),{0BD86400-A403-4212-B484-0E144CEC717B},0,snapshot
+The Goofy Goobers,2026,12,DROP,Braelon Allen,RB,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
+The Goofy Goobers,2026,12,DROP,Bo Nix,QB,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
+The Goofy Goobers,2026,12,DROP,Jeremiyah Love,RB,Infinite Blitz,(FA),{81BF2CAD-580F-4F0A-A112-DEBABC624798},0,snapshot
+The Goofy Goobers,2026,12,DROP,Devaughn Vele,WR,Knee Chubbs 401(k),(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,snapshot
 The Goofy Goobers,2026,12,DROP,Chiefs D/ST,D/ST,Knee Chubbs 401(k),(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
+The Goofy Goobers,2026,13,ADD,Sam Darnold,QB,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+The Goofy Goobers,2026,13,ADD,Tyler Allgeier,RB,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+The Goofy Goobers,2026,13,ADD,Cade Otton,TE,(FA),Revenge of De Smithy,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+The Goofy Goobers,2026,13,ADD,Devin Singletary,RB,(FA),Rice Rice Baby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+The Goofy Goobers,2026,13,ADD,Keenan Allen,WR,(FA),Rice Rice Baby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+The Goofy Goobers,2026,13,ADD,49ers D/ST,D/ST,(FA),Fiery Dragons,{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
+The Goofy Goobers,2026,13,ADD,AJ Barner,TE,(FA),Fiery Dragons,{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
+The Goofy Goobers,2026,13,ADD,Austin Ekeler,RB,(FA),Knee Chubbs 401(k),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
+The Goofy Goobers,2026,13,ADD,Jaylen Waddle,WR,(FA),Knee Chubbs 401(k),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
+The Goofy Goobers,2026,13,ADD,Sean Tucker,RB,(FA),Bands Emeka Dance,{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
+The Goofy Goobers,2026,13,ADD,Chase McLaughlin,K,(FA),Wookie Warriors,{48DD5405-3EC5-4B60-8CF7-01337C5A9438},0,activity
+The Goofy Goobers,2026,13,ADD,Bengals D/ST,D/ST,(FA),Chum is Fum,{0133199B-35FB-4A3D-895E-622E61E976F3},0,activity
+The Goofy Goobers,2026,13,DROP,DeMario Douglas,WR,Rice Rice Baby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+The Goofy Goobers,2026,13,DROP,Kenny Gainwell,RB,Rice Rice Baby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+The Goofy Goobers,2026,13,DROP,Antonio Williams,WR,Fiery Dragons,(FA),{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
+The Goofy Goobers,2026,13,DROP,Commanders D/ST,D/ST,Fiery Dragons,(FA),{0BD86400-A403-4212-B484-0E144CEC717B},0,activity
+The Goofy Goobers,2026,13,DROP,Chimere Dike,WR,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+The Goofy Goobers,2026,13,DROP,Kirk Cousins,QB,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+The Goofy Goobers,2026,13,DROP,Josh Cameron,WR,Revenge of De Smithy,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+The Goofy Goobers,2026,13,DROP,Jadarian Price,RB,Bands Emeka Dance,(FA),{ACAB1E9E-16AE-49C8-80FB-6C40F0A1BE48},0,activity
+The Goofy Goobers,2026,13,DROP,Brian Thomas Jr.,WR,Knee Chubbs 401(k),(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
+The Goofy Goobers,2026,13,DROP,Matt Gay,K,Wookie Warriors,(FA),{48DD5405-3EC5-4B60-8CF7-01337C5A9438},0,activity
+The Goofy Goobers,2026,13,DROP,Bears D/ST,D/ST,Chum is Fum,(FA),{0133199B-35FB-4A3D-895E-622E61E976F3},0,activity
