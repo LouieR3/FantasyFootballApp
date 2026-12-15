@@ -69,8 +69,8 @@ team_name = "Graesser's Golden Receivers"
 league = League(league_id=310334683, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
 team_name = "The Golden Receivers"
 # Family League
-league = League(league_id=1343668602, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
-team_name = "Big Bosh Bashers"
+# league = League(league_id=1343668602, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
+# team_name = "Big Bosh Bashers"
 # EBC League
 # league = League(league_id=1118513122, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
 # team_name = "P90 Asiimov"
