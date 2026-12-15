@@ -195,25 +195,41 @@ Ross' Fantasy League,2026,12,DROP,Kirk Cousins,QB,Ross' Sauces,(FA),{F8ED09F9-E3
 Ross' Fantasy League,2026,12,DROP,A.J. Brown,WR,Penguins FC,(FA),{B09021F7-1FD3-4A7C-88A1-FF4EDDEA2BAE},0,snapshot
 Ross' Fantasy League,2026,13,TRADE,Zach Charbonnet,RB,Penguins FC,Big CP,{97D2EB78-E92D-4E1F-94B3-CE836B504199},0,snapshot
 Ross' Fantasy League,2026,13,TRADE,Stefon Diggs,WR,Penguins FC,Big CP,{97D2EB78-E92D-4E1F-94B3-CE836B504199},0,snapshot
-Ross' Fantasy League,2026,13,ADD,Buccaneers D/ST,D/ST,(FA),Chase Ball. Touchdown!,{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
-Ross' Fantasy League,2026,13,ADD,Josh Cameron,WR,(FA),Chase Ball. Touchdown!,{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
-Ross' Fantasy League,2026,13,ADD,Eagles D/ST,D/ST,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
-Ross' Fantasy League,2026,13,ADD,Jake Bates,K,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
-Ross' Fantasy League,2026,13,ADD,Jalen Coker,WR,(FA),big beautiful lugia,{CFEF77D1-EE9E-4B33-A5B9-5529BF6DA67A},0,activity
+Ross' Fantasy League,2026,13,ADD,Buccaneers D/ST,D/ST,(FA),Chase Ball. Touchdown!,{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,snapshot
+Ross' Fantasy League,2026,13,ADD,Josh Cameron,WR,(FA),Chase Ball. Touchdown!,{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,snapshot
+Ross' Fantasy League,2026,13,ADD,Eagles D/ST,D/ST,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,snapshot
+Ross' Fantasy League,2026,13,ADD,Jake Bates,K,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,snapshot
+Ross' Fantasy League,2026,13,ADD,Jalen Coker,WR,(FA),big beautiful lugia,{CFEF77D1-EE9E-4B33-A5B9-5529BF6DA67A},0,snapshot
 Ross' Fantasy League,2026,13,TRADE,DJ Moore,WR,Penguins FC,Tailed Bijan Bomb,{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,snapshot
-Ross' Fantasy League,2026,13,ADD,Rhamondre Stevenson,RB,(FA),Tailed Bijan Bomb,{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,activity
-Ross' Fantasy League,2026,13,ADD,Sam Darnold,QB,(FA),Tailed Bijan Bomb,{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,activity
-Ross' Fantasy League,2026,13,ADD,Tyler Allgeier,RB,(FA),Yvng Killas,{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
+Ross' Fantasy League,2026,13,ADD,Rhamondre Stevenson,RB,(FA),Tailed Bijan Bomb,{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,snapshot
+Ross' Fantasy League,2026,13,ADD,Sam Darnold,QB,(FA),Tailed Bijan Bomb,{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,snapshot
+Ross' Fantasy League,2026,13,ADD,Tyler Allgeier,RB,(FA),Yvng Killas,{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,snapshot
 Ross' Fantasy League,2026,13,TRADE,Nico Collins,WR,Tailed Bijan Bomb,Penguins FC,{B09021F7-1FD3-4A7C-88A1-FF4EDDEA2BAE},0,snapshot
 Ross' Fantasy League,2026,13,TRADE,Harold Fannin Jr.,TE,Big CP,Penguins FC,{B09021F7-1FD3-4A7C-88A1-FF4EDDEA2BAE},0,snapshot
 Ross' Fantasy League,2026,13,ADD,Deebo Samuel Sr.,WR,(FA),Penguins FC,{B09021F7-1FD3-4A7C-88A1-FF4EDDEA2BAE},0,activity
-Ross' Fantasy League,2026,13,DROP,Michael Wilson,WR,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
-Ross' Fantasy League,2026,13,DROP,Texans D/ST,D/ST,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
-Ross' Fantasy League,2026,13,DROP,Rams D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
-Ross' Fantasy League,2026,13,DROP,Chiefs D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
-Ross' Fantasy League,2026,13,DROP,Commanders D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
+Ross' Fantasy League,2026,13,DROP,Michael Wilson,WR,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Texans D/ST,D/ST,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Rams D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Chiefs D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Commanders D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,snapshot
 Ross' Fantasy League,2026,13,DROP,Chris Godwin Jr.,WR,Big CP,(FA),{97D2EB78-E92D-4E1F-94B3-CE836B504199},0,snapshot
-Ross' Fantasy League,2026,13,DROP,C.J. Stroud,QB,big beautiful lugia,(FA),{CFEF77D1-EE9E-4B33-A5B9-5529BF6DA67A},0,activity
-Ross' Fantasy League,2026,13,DROP,Jadarian Price,RB,Yvng Killas,(FA),{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
-Ross' Fantasy League,2026,13,DROP,Drake Maye,QB,Tailed Bijan Bomb,(FA),{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,activity
-Ross' Fantasy League,2026,13,DROP,Tyler Shough,QB,Tailed Bijan Bomb,(FA),{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,activity
+Ross' Fantasy League,2026,13,DROP,C.J. Stroud,QB,big beautiful lugia,(FA),{CFEF77D1-EE9E-4B33-A5B9-5529BF6DA67A},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Jadarian Price,RB,Yvng Killas,(FA),{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Drake Maye,QB,Tailed Bijan Bomb,(FA),{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,snapshot
+Ross' Fantasy League,2026,13,DROP,Tyler Shough,QB,Tailed Bijan Bomb,(FA),{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,snapshot
+Ross' Fantasy League,2026,14,ADD,Fernando Mendoza,QB,(FA),Yvng Killas,{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
+Ross' Fantasy League,2026,14,ADD,Browns D/ST,D/ST,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
+Ross' Fantasy League,2026,14,ADD,Sione Vaki,RB,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
+Ross' Fantasy League,2026,14,ADD,Raiders D/ST,D/ST,(FA),Ross' Sauces,{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
+Ross' Fantasy League,2026,14,ADD,Bears D/ST,D/ST,(FA),Chase Ball. Touchdown!,{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
+Ross' Fantasy League,2026,14,ADD,Kyle Monangai,RB,(FA),Chase Ball. Touchdown!,{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
+Ross' Fantasy League,2026,14,ADD,Packers D/ST,D/ST,(FA),Penguins FC,{B09021F7-1FD3-4A7C-88A1-FF4EDDEA2BAE},0,activity
+Ross' Fantasy League,2026,14,ADD,C.J. Stroud,QB,(FA),Tailed Bijan Bomb,{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,activity
+Ross' Fantasy League,2026,14,DROP,Cam Skattebo,RB,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
+Ross' Fantasy League,2026,14,DROP,Chig Okonkwo,TE,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
+Ross' Fantasy League,2026,14,DROP,Josh Cameron,WR,Chase Ball. Touchdown!,(FA),{FDCCB170-6343-4A5C-BBA2-4A7EE4C6F76A},0,activity
+Ross' Fantasy League,2026,14,DROP,Eagles D/ST,D/ST,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
+Ross' Fantasy League,2026,14,DROP,Jake Bates,K,Ross' Sauces,(FA),{F8ED09F9-E354-49AF-ADF7-73E9D32B62EB},0,activity
+Ross' Fantasy League,2026,14,DROP,Sam Darnold,QB,Tailed Bijan Bomb,(FA),{B644AC1E-B15A-492F-90A8-E74A28ECCC48},0,activity
+Ross' Fantasy League,2026,14,DROP,David Montgomery,RB,Yvng Killas,(FA),{33129857-4E92-4DF2-BA53-0AA5B27FA2F5},0,activity
+Ross' Fantasy League,2026,14,DROP,Chris Rodriguez Jr.,RB,Penguins FC,(FA),{B09021F7-1FD3-4A7C-88A1-FF4EDDEA2BAE},0,activity

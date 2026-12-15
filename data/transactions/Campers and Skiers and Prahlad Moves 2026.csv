@@ -199,21 +199,28 @@ Campers and Skiers and Prahlad,2026,12,DROP,Drake Maye,QB,Cutlet Slutz,(FA),{0CE
 Campers and Skiers and Prahlad,2026,12,DROP,Mark Andrews,TE,Cutlet Slutz,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,snapshot
 Campers and Skiers and Prahlad,2026,12,DROP,Corey Kiner,RB,Cutlet Slutz,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,snapshot
 Campers and Skiers and Prahlad,2026,12,DROP,J.K. Dobbins,RB,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
-Campers and Skiers and Prahlad,2026,13,ADD,Sam Darnold,QB,(FA),Cutlet Slutz,{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Josh Cameron,WR,(FA),Alley Cats,{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Cooper Kupp,WR,(FA),Alley Cats,{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Malachi Fields,WR,(FA),BB-Ate My Lemons,{D08A1391-7D90-4C74-8A13-917D909C7482},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Samaje Perine,RB,(FA),J.K. Dobby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Devin Singletary,RB,(FA),J.K. Dobby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Romeo Doubs,WR,(FA),J.K. Dobby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+Campers and Skiers and Prahlad,2026,13,ADD,Sam Darnold,QB,(FA),Cutlet Slutz,{0CE04EAF-1603-4259-869A-A567F9953F44},0,snapshot
+Campers and Skiers and Prahlad,2026,13,ADD,Josh Cameron,WR,(FA),Alley Cats,{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,snapshot
+Campers and Skiers and Prahlad,2026,13,ADD,Cooper Kupp,WR,(FA),Alley Cats,{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,snapshot
+Campers and Skiers and Prahlad,2026,13,ADD,Malachi Fields,WR,(FA),BB-Ate My Lemons,{D08A1391-7D90-4C74-8A13-917D909C7482},0,snapshot
+Campers and Skiers and Prahlad,2026,13,ADD,Samaje Perine,RB,(FA),J.K. Dobby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Campers and Skiers and Prahlad,2026,13,ADD,Devin Singletary,RB,(FA),J.K. Dobby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Campers and Skiers and Prahlad,2026,13,ADD,Romeo Doubs,WR,(FA),J.K. Dobby,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
 Campers and Skiers and Prahlad,2026,13,ADD,Bills D/ST,D/ST,(FA),Knee Chubbs,{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
-Campers and Skiers and Prahlad,2026,13,ADD,Jake Bates,K,(FA),Maulin's Monstrous Team,{DA4BDCF4-80A2-4AA3-BAD8-84137CA04536},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Ryan Flournoy,WR,Alley Cats,(FA),{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Antonio Williams,WR,Alley Cats,(FA),{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Kenny Gainwell,RB,BB-Ate My Lemons,(FA),{D08A1391-7D90-4C74-8A13-917D909C7482},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Deshaun Watson,QB,Cutlet Slutz,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Commanders D/ST,D/ST,Knee Chubbs,(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Lamar Jackson,QB,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,DeMario Douglas,WR,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Xavier Hutchinson,WR,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
-Campers and Skiers and Prahlad,2026,13,DROP,Spencer Shrader,K,Maulin's Monstrous Team,(FA),{DA4BDCF4-80A2-4AA3-BAD8-84137CA04536},0,activity
+Campers and Skiers and Prahlad,2026,13,ADD,Jake Bates,K,(FA),Maulin's Monstrous Team,{DA4BDCF4-80A2-4AA3-BAD8-84137CA04536},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Ryan Flournoy,WR,Alley Cats,(FA),{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Antonio Williams,WR,Alley Cats,(FA),{135CE830-2B82-4A28-8CDD-6E8EB575382A},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Kenny Gainwell,RB,BB-Ate My Lemons,(FA),{D08A1391-7D90-4C74-8A13-917D909C7482},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Deshaun Watson,QB,Cutlet Slutz,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Commanders D/ST,D/ST,Knee Chubbs,(FA),{2B84F6B0-13D8-436F-84F6-B013D8736FBB},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Lamar Jackson,QB,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,DeMario Douglas,WR,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Xavier Hutchinson,WR,J.K. Dobby,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Campers and Skiers and Prahlad,2026,13,DROP,Spencer Shrader,K,Maulin's Monstrous Team,(FA),{DA4BDCF4-80A2-4AA3-BAD8-84137CA04536},0,snapshot
+Campers and Skiers and Prahlad,2026,14,ADD,Caleb Douglas,WR,(FA),Cutlet Slutz,{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Campers and Skiers and Prahlad,2026,14,ADD,Fernando Mendoza,QB,(FA),Cutlet Slutz,{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Campers and Skiers and Prahlad,2026,14,ADD,Matt Gay,K,(FA),BB-Ate My Lemons,{D08A1391-7D90-4C74-8A13-917D909C7482},0,activity
+Campers and Skiers and Prahlad,2026,14,DROP,Rams D/ST,D/ST,Cutlet Slutz,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Campers and Skiers and Prahlad,2026,14,DROP,Sam Darnold,QB,Cutlet Slutz,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Campers and Skiers and Prahlad,2026,14,DROP,Michael Mayer,TE,BB-Ate My Lemons,(FA),{D08A1391-7D90-4C74-8A13-917D909C7482},0,activity
+Campers and Skiers and Prahlad,2026,14,DROP,Chris Rodriguez Jr.,RB,The Turbanator,(FA),{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity

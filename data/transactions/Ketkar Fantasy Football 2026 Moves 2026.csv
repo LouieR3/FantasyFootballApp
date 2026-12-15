@@ -201,22 +201,38 @@ Ketkar Fantasy Football 2026,2026,12,ADD,AJ Barner,TE,(FA),Ashu’s Seahawks ,{E
 Ketkar Fantasy Football 2026,2026,12,DROP,Denzel Boston,WR,Gotham City Gridiron Gang ,(FA),{26C04448-1F3E-4910-8543-01A4DAB0A6B5},0,snapshot
 Ketkar Fantasy Football 2026,2026,12,DROP,Aaron Rodgers,QB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
 Ketkar Fantasy Football 2026,2026,12,DROP,Juwan Johnson,TE,Ashu’s Seahawks ,(FA),{EB42F8FA-666E-421C-86D3-2DBEA5429D63},0,snapshot
-Ketkar Fantasy Football 2026,2026,13,ADD,Eagles D/ST,D/ST,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Baker Mayfield,QB,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Malachi Fields,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Josh Cameron,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Jalen Coker,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Mike Gesicki,TE,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Drew Stevens,K,(FA),Walnut Rushers,{955EB9AF-875B-4D41-91AE-55067ED13817},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Broncos D/ST,D/ST,(FA),Walnut Rushers,{955EB9AF-875B-4D41-91AE-55067ED13817},0,activity
-Ketkar Fantasy Football 2026,2026,13,ADD,Tucker Kraft,TE,(FA),Akshata's Angry Team,{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Spencer Shrader,K,Walnut Rushers,(FA),{955EB9AF-875B-4D41-91AE-55067ED13817},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Ravens D/ST,D/ST,Walnut Rushers,(FA),{955EB9AF-875B-4D41-91AE-55067ED13817},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Woody Marks,RB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Jaguars D/ST,D/ST,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Jameson Williams,WR,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Darren Waller,TE,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Cam Ward,QB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Deshaun Watson,QB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Colston Loveland,TE,Akshata's Angry Team,(FA),{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
-Ketkar Fantasy Football 2026,2026,13,DROP,Bo Nix,QB,Gotham City Gridiron Gang ,(FA),{26C04448-1F3E-4910-8543-01A4DAB0A6B5},0,activity
+Ketkar Fantasy Football 2026,2026,13,ADD,Eagles D/ST,D/ST,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Baker Mayfield,QB,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Malachi Fields,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Josh Cameron,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Jalen Coker,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Mike Gesicki,TE,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Drew Stevens,K,(FA),Walnut Rushers,{955EB9AF-875B-4D41-91AE-55067ED13817},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Broncos D/ST,D/ST,(FA),Walnut Rushers,{955EB9AF-875B-4D41-91AE-55067ED13817},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,ADD,Tucker Kraft,TE,(FA),Akshata's Angry Team,{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Spencer Shrader,K,Walnut Rushers,(FA),{955EB9AF-875B-4D41-91AE-55067ED13817},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Ravens D/ST,D/ST,Walnut Rushers,(FA),{955EB9AF-875B-4D41-91AE-55067ED13817},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Woody Marks,RB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Jaguars D/ST,D/ST,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Jameson Williams,WR,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Darren Waller,TE,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Cam Ward,QB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Deshaun Watson,QB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Colston Loveland,TE,Akshata's Angry Team,(FA),{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,snapshot
+Ketkar Fantasy Football 2026,2026,13,DROP,Bo Nix,QB,Gotham City Gridiron Gang ,(FA),{26C04448-1F3E-4910-8543-01A4DAB0A6B5},0,snapshot
+Ketkar Fantasy Football 2026,2026,14,ADD,Josh Downs,WR,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Jordan Mason,RB,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Joe Milton III,QB,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Eli Raridon,TE,(FA),FP Jets,{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Jake Bates,K,(FA),Akshata's Angry Team,{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Jameson Williams,WR,(FA),Akshata's Angry Team,{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Sione Vaki,RB,(FA),Gotham City Gridiron Gang ,{26C04448-1F3E-4910-8543-01A4DAB0A6B5},0,activity
+Ketkar Fantasy Football 2026,2026,14,ADD,Pat Bryant,WR,(FA),Gotham City Gridiron Gang ,{26C04448-1F3E-4910-8543-01A4DAB0A6B5},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Kyren Williams,RB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Rico Dowdle,RB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Baker Mayfield,QB,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Mike Gesicki,TE,FP Jets,(FA),{16AA87D0-953F-4F2A-AA87-D0953F7F2ACE},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Jonathon Brooks,RB,Akshata's Angry Team,(FA),{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Dallas Goedert,TE,Akshata's Angry Team,(FA),{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Brenton Strange,TE,Akshata's Angry Team,(FA),{DC1A85FE-EF3B-4DB2-BB4D-7CC346ED1F83},0,activity
+Ketkar Fantasy Football 2026,2026,14,DROP,Jordyn Tyson,WR,Gotham City Gridiron Gang ,(FA),{26C04448-1F3E-4910-8543-01A4DAB0A6B5},0,activity

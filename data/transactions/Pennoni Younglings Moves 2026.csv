@@ -39,12 +39,12 @@ Pennoni Younglings,2026,3,DROP,Bears D/ST,D/ST,Eli,(FA),{4406D5E2-027E-496A-8DB3
 Pennoni Younglings,2026,3,DROP,Lions D/ST,D/ST,Pho_King,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
 Pennoni Younglings,2026,4,ADD,Sam Darnold,QB,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
 Pennoni Younglings,2026,4,ADD,Darren Waller,TE,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
-Pennoni Younglings,2026,4,TRADE,Ja'Marr Chase,WR,Daddy's Finally Home,Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,snapshot
-Pennoni Younglings,2026,4,TRADE,Quinshon Judkins,RB,Daddy's Finally Home,Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,snapshot
+Pennoni Younglings,2026,4,TRADE,Ja'Marr Chase,WR,Daddy's Finally Home,Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,activity
+Pennoni Younglings,2026,4,TRADE,Quinshon Judkins,RB,Daddy's Finally Home,Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,activity
 Pennoni Younglings,2026,4,ADD,Kalif Raymond,WR,(FA),Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,snapshot
 Pennoni Younglings,2026,4,ADD,Spencer Shrader,K,(FA),Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,snapshot
-Pennoni Younglings,2026,4,TRADE,Rome Odunze,WR,Eli,Daddy's Finally Home,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
-Pennoni Younglings,2026,4,TRADE,Bijan Robinson,RB,Eli,Daddy's Finally Home,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
+Pennoni Younglings,2026,4,TRADE,Rome Odunze,WR,Eli,Daddy's Finally Home,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+Pennoni Younglings,2026,4,TRADE,Bijan Robinson,RB,Eli,Daddy's Finally Home,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
 Pennoni Younglings,2026,4,ADD,Browns D/ST,D/ST,(FA),Daddy's Finally Home,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,snapshot
 Pennoni Younglings,2026,4,ADD,Bears D/ST,D/ST,(FA),Pho_King,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
 Pennoni Younglings,2026,4,ADD,Jaylen Wright,RB,(FA),Pho_King,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
@@ -314,36 +314,58 @@ Pennoni Younglings,2026,12,DROP,Cairo Santos,K,Daddy's Finally Home,(FA),{4C1C52
 Pennoni Younglings,2026,12,DROP,Chiefs D/ST,D/ST,The Golden Receivers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
 Pennoni Younglings,2026,12,DROP,Justice Hill,RB,Pho_King,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
 Pennoni Younglings,2026,12,DROP,Dylan Sampson,RB,Eli,(FA),{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,snapshot
-Pennoni Younglings,2026,13,ADD,Chimere Dike,WR,(FA),Lets Get Structural,{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
-Pennoni Younglings,2026,13,ADD,Konata Mumpfield,WR,(FA),Prahlad's Ghost,{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
-Pennoni Younglings,2026,13,ADD,Eagles D/ST,D/ST,(FA),Prahlad's Ghost,{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
-Pennoni Younglings,2026,13,ADD,Drew Stevens,K,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,ADD,RJ Harvey,RB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,ADD,Baker Mayfield,QB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,ADD,Shedeur Sanders,QB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
+Pennoni Younglings,2026,13,ADD,Chimere Dike,WR,(FA),Lets Get Structural,{0CE04EAF-1603-4259-869A-A567F9953F44},0,snapshot
+Pennoni Younglings,2026,13,ADD,Konata Mumpfield,WR,(FA),Prahlad's Ghost,{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,snapshot
+Pennoni Younglings,2026,13,ADD,Eagles D/ST,D/ST,(FA),Prahlad's Ghost,{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,snapshot
+Pennoni Younglings,2026,13,ADD,Drew Stevens,K,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,ADD,RJ Harvey,RB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,ADD,Baker Mayfield,QB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,ADD,Shedeur Sanders,QB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
 Pennoni Younglings,2026,13,ADD,Justice Hill,RB,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,ADD,Samaje Perine,RB,(FA),Little Bill,{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,activity
-Pennoni Younglings,2026,13,ADD,Jordan Addison,WR,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,activity
-Pennoni Younglings,2026,13,ADD,Malachi Fields,WR,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,activity
-Pennoni Younglings,2026,13,ADD,AJ Barner,TE,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,activity
-Pennoni Younglings,2026,13,ADD,Bills D/ST,D/ST,(FA),Tomas,{B3FA8480-A668-4D07-BBEA-F82A86C03CDB},0,activity
-Pennoni Younglings,2026,13,ADD,Dominic Zvada,K,(FA),Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,activity
-Pennoni Younglings,2026,13,ADD,Fernando Mendoza,QB,(FA),The Golden Receivers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
-Pennoni Younglings,2026,13,ADD,Elic Ayomanor,WR,(FA),Pho_King,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
-Pennoni Younglings,2026,13,DROP,Deshaun Watson,QB,Lets Get Structural,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
-Pennoni Younglings,2026,13,DROP,Dallas Goedert,TE,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
-Pennoni Younglings,2026,13,DROP,Giants D/ST,D/ST,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
-Pennoni Younglings,2026,13,DROP,Alec Pierce,WR,Little Bill,(FA),{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,activity
-Pennoni Younglings,2026,13,DROP,Alvin Kamara,RB,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,DROP,Tyler Shough,QB,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,DROP,Chase McLaughlin,K,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,DROP,Jason Sanders,K,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,DROP,Bo Nix,QB,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
-Pennoni Younglings,2026,13,DROP,Chargers D/ST,D/ST,Tomas,(FA),{B3FA8480-A668-4D07-BBEA-F82A86C03CDB},0,activity
-Pennoni Younglings,2026,13,DROP,Malik Washington,WR,Cman,(FA),{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,activity
-Pennoni Younglings,2026,13,DROP,Dontayvion Wicks,WR,Cman,(FA),{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,activity
-Pennoni Younglings,2026,13,DROP,Lions D/ST,D/ST,Cman,(FA),{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,activity
-Pennoni Younglings,2026,13,DROP,Matthew Stafford,QB,The Golden Receivers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
-Pennoni Younglings,2026,13,DROP,Antonio Williams,WR,The Golden Receivers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Pennoni Younglings,2026,13,ADD,Samaje Perine,RB,(FA),Little Bill,{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,snapshot
+Pennoni Younglings,2026,13,ADD,Jordan Addison,WR,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
+Pennoni Younglings,2026,13,ADD,Malachi Fields,WR,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
+Pennoni Younglings,2026,13,ADD,AJ Barner,TE,(FA),Cman,{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
+Pennoni Younglings,2026,13,ADD,Bills D/ST,D/ST,(FA),Tomas,{B3FA8480-A668-4D07-BBEA-F82A86C03CDB},0,snapshot
+Pennoni Younglings,2026,13,ADD,Dominic Zvada,K,(FA),Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,snapshot
+Pennoni Younglings,2026,13,ADD,Fernando Mendoza,QB,(FA),The Golden Receivers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
+Pennoni Younglings,2026,13,ADD,Elic Ayomanor,WR,(FA),Pho_King,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Pennoni Younglings,2026,13,DROP,Deshaun Watson,QB,Lets Get Structural,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,snapshot
+Pennoni Younglings,2026,13,DROP,Dallas Goedert,TE,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,snapshot
+Pennoni Younglings,2026,13,DROP,Giants D/ST,D/ST,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,snapshot
+Pennoni Younglings,2026,13,DROP,Alec Pierce,WR,Little Bill,(FA),{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,snapshot
+Pennoni Younglings,2026,13,DROP,Alvin Kamara,RB,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,DROP,Tyler Shough,QB,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,DROP,Chase McLaughlin,K,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,DROP,Jason Sanders,K,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,DROP,Bo Nix,QB,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,snapshot
+Pennoni Younglings,2026,13,DROP,Chargers D/ST,D/ST,Tomas,(FA),{B3FA8480-A668-4D07-BBEA-F82A86C03CDB},0,snapshot
+Pennoni Younglings,2026,13,DROP,Malik Washington,WR,Cman,(FA),{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
+Pennoni Younglings,2026,13,DROP,Dontayvion Wicks,WR,Cman,(FA),{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
+Pennoni Younglings,2026,13,DROP,Lions D/ST,D/ST,Cman,(FA),{3038B793-C0D8-4773-82BA-30F522EA1C1A},0,snapshot
+Pennoni Younglings,2026,13,DROP,Matthew Stafford,QB,The Golden Receivers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
+Pennoni Younglings,2026,13,DROP,Antonio Williams,WR,The Golden Receivers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,snapshot
 Pennoni Younglings,2026,13,DROP,Kimani Vidal,RB,Eli,(FA),{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,activity
-Pennoni Younglings,2026,13,DROP,J.K. Dobbins,RB,Pho_King,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+Pennoni Younglings,2026,13,DROP,J.K. Dobbins,RB,Pho_King,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,snapshot
+Pennoni Younglings,2026,14,ADD,DeMario Douglas,WR,(FA),Lets Get Structural,{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Pennoni Younglings,2026,14,ADD,Keaton Mitchell,RB,(FA),Lets Get Structural,{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Pennoni Younglings,2026,14,ADD,Jason Sanders,K,(FA),J. Dobbs Holdings LLC,{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
+Pennoni Younglings,2026,14,ADD,Isiah Pacheco,RB,(FA),Daddy's Finally Home,{4C1C5213-4BB5-4243-87AC-0BCB2D637264},0,activity
+Pennoni Younglings,2026,14,ADD,Cade Otton,TE,(FA),Prahlad's Ghost,{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
+Pennoni Younglings,2026,14,ADD,Dylan Sampson,RB,(FA),Prahlad's Ghost,{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
+Pennoni Younglings,2026,14,ADD,Joe Milton III,QB,(FA),Eli,{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,activity
+Pennoni Younglings,2026,14,ADD,Sione Vaki,RB,(FA),Little Bill,{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,activity
+Pennoni Younglings,2026,14,ADD,Eli Raridon,TE,(FA),Little Bill,{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,activity
+Pennoni Younglings,2026,14,ADD,Andre Szmyt,K,(FA),Pho_King,{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
+Pennoni Younglings,2026,14,ADD,Jaylen Wright,RB,(FA),The Golden Receivers,{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Pennoni Younglings,2026,14,DROP,Drake Maye,QB,Lets Get Structural,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Pennoni Younglings,2026,14,DROP,Chimere Dike,WR,Lets Get Structural,(FA),{0CE04EAF-1603-4259-869A-A567F9953F44},0,activity
+Pennoni Younglings,2026,14,DROP,Omar Cooper Jr.,WR,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
+Pennoni Younglings,2026,14,DROP,Konata Mumpfield,WR,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
+Pennoni Younglings,2026,14,DROP,Eagles D/ST,D/ST,Prahlad's Ghost,(FA),{0FCD52B7-4836-49D1-8E35-7FFB99B37B42},0,activity
+Pennoni Younglings,2026,14,DROP,Drew Stevens,K,J. Dobbs Holdings LLC,(FA),{B3221D79-B4BD-48BE-A802-D450FBD90ACF},0,activity
+Pennoni Younglings,2026,14,DROP,Chig Okonkwo,TE,Little Bill,(FA),{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,activity
+Pennoni Younglings,2026,14,DROP,Samaje Perine,RB,Little Bill,(FA),{E5F04052-4D5B-41A7-B040-524D5BF1A7E1},0,activity
+Pennoni Younglings,2026,14,DROP,Brian Robinson Jr.,RB,Eli,(FA),{4406D5E2-027E-496A-8DB3-92E87CDFFD33},0,activity
+Pennoni Younglings,2026,14,DROP,Chris Rodriguez Jr.,RB,The Golden Receivers,(FA),{4656A2AD-A939-460B-96A2-ADA939760B8B},0,activity
+Pennoni Younglings,2026,14,DROP,Elic Ayomanor,WR,Pho_King,(FA),{8E853A19-B927-4F0B-B78A-85B0F21BBBBB},0,activity
