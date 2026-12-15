@@ -30,6 +30,7 @@ while _d != _os.path.dirname(_d) and not _os.path.exists(_os.path.join(_d, 'path
 _sys.path.insert(0, _d)
 
 import glob
+import itertools
 import os
 import re
 from functools import lru_cache
@@ -211,16 +212,79 @@ def _live_league_mapping(league, year):
         return {}
 
 
+def _chain_match_renames(g, anchors, extra):
+    """Match `extra` team names (seen in matchup frame `g`) onto whichever of
+    `anchors` they were renamed from/to, by elimination: a team's names play
+    disjoint weeks, never play each other, and their combined game counts
+    complete a normal season. A team can rename more than once in a season, so
+    every subset of `extra` - not just single names - is tried against each
+    anchor whose own week count falls short of a full season.
+
+    Returns {extra_name: anchor_name} for every match found; anything still
+    ambiguous is left out.
+    """
+    names = set(anchors) | set(extra)
+    weeks = {name: set(g[(g['Home Team'] == name) | (g['Away Team'] == name)]['Week'])
+             for name in names}
+    typical = max((len(weeks[n]) for n in anchors if n in weeks), default=0)
+
+    def played_each_other(a, b):
+        return not g[((g['Home Team'] == a) & (g['Away Team'] == b)) |
+                     ((g['Home Team'] == b) & (g['Away Team'] == a))].empty
+
+    result = {}
+    remaining = sorted(extra)
+    for cand in sorted(anchors):
+        if cand not in weeks or not remaining:
+            continue
+        cand_weeks = weeks[cand]
+        if len(cand_weeks) == typical:
+            continue  # already played a full season under its own name
+
+        # smallest subsets first: a single-name rename is far more common than
+        # a chain, and this keeps the search cheap in that common case
+        found = None
+        for size in range(1, len(remaining) + 1):
+            for combo in itertools.combinations(remaining, size):
+                combo_weeks = [weeks[n] for n in combo]
+                if len(cand_weeks) + sum(len(w) for w in combo_weeks) != typical:
+                    continue
+                if any(a & b for i, a in enumerate(combo_weeks)
+                       for b in combo_weeks[i + 1:]):
+                    continue  # two of the extra names overlap in-season
+                if any(w & cand_weeks for w in combo_weeks):
+                    continue  # an extra name overlaps the anchor's own weeks
+                pairs = list(combo) + [cand]
+                if any(played_each_other(x, y)
+                       for i, x in enumerate(pairs) for y in pairs[i + 1:]):
+                    continue  # two of these "same team" names played each other
+                found = combo
+                break
+            if found:
+                break
+
+        if found:
+            for name in found:
+                result[name] = cand
+                remaining.remove(name)
+    return result
+
+
 def resolve_teams(league):
     """(year, team name) -> owner id for one league, including renamed teams.
 
     Names seen in the matchup data but not in the draft data are matched by
     elimination: if a season has exactly one unclaimed name on each side they
-    must be the same team. Anything still ambiguous is left unmapped rather than
-    guessed, and surfaced by `unresolved_teams`.
+    must be the same team. A team can also rename more than once in a season
+    (a chain of two or more extra names); that is matched by trying every
+    subset of the still-unclaimed names against each drafted name that didn't
+    play a full season under its own name. Anything still ambiguous is left
+    unmapped rather than guessed, and surfaced by `unresolved_teams`.
 
     For ongoing seasons without draft data (e.g., current year), live league
-    data from ESPN is used as fallback to resolve teams to owners.
+    data from ESPN is used as fallback to resolve teams to owners - but that
+    only knows a team's *current* name, so a name retired mid-season by a
+    later rename (and never seen in any draft) can still end up unresolved.
     """
     league = registry.canonical(league)
     xw = owner_crosswalk()
@@ -240,37 +304,30 @@ def resolve_teams(league):
             mapping[(year, extra[0])] = mapping[(year, spare[0])]
             continue
 
-        # mid-season rename: *both* names show up in the matchup data, just in
-        # different weeks, so set arithmetic finds nothing. A renamed team is
-        # identifiable because its two names play in disjoint weeks, never play
-        # each other, and their game counts add up to a normal season.
-        if not extra:
-            continue
-        weeks = {}
-        for name in seen:
-            rows = g[(g['Home Team'] == name) | (g['Away Team'] == name)]
-            weeks[name] = set(rows['Week'])
-        typical = max((len(w) for n, w in weeks.items() if n in drafted), default=0)
-        for name in extra:
-            for cand in drafted:
-                if cand not in weeks:
-                    continue
-                played_each_other = not g[
-                    ((g['Home Team'] == name) & (g['Away Team'] == cand)) |
-                    ((g['Home Team'] == cand) & (g['Away Team'] == name))].empty
-                if (not weeks[name] & weeks[cand]
-                        and not played_each_other
-                        and len(weeks[name]) + len(weeks[cand]) == typical):
-                    mapping[(year, name)] = mapping[(year, cand)]
-                    break
+        # mid-season rename(s): the name(s) show up in the matchup data, just in
+        # different weeks, so set arithmetic finds nothing - see
+        # `_chain_match_renames`.
+        for name, cand in _chain_match_renames(g, drafted, extra).items():
+            mapping[(year, name)] = mapping[(year, cand)]
 
-    # Try to resolve remaining unresolved teams using live league data (e.g., for ongoing seasons)
+    # Try to resolve remaining unresolved teams using live league data (e.g.,
+    # for ongoing seasons). That only knows each team's *current* ESPN name, so
+    # a name retired by an earlier-in-the-season rename (and never seen in any
+    # draft) won't resolve this way - chain-match those onto whichever newly
+    # resolved name shares disjoint weeks with them, same as above but using
+    # the live names as anchors instead of draft-day ones.
     for year, g in am.groupby('Year'):
         seen = {n for n in set(g['Home Team']) | set(g['Away Team']) if n}
         unresolved = {name for name in seen if (year, name) not in mapping}
-        if unresolved:
-            live_mapping = _live_league_mapping(league, year)
-            mapping.update(live_mapping)
+        if not unresolved:
+            continue
+        mapping.update(_live_league_mapping(league, year))
+
+        still_unresolved = sorted(name for name in seen if (year, name) not in mapping)
+        resolved = {name for name in seen if (year, name) in mapping}
+        if still_unresolved and resolved:
+            for name, cand in _chain_match_renames(g, resolved, still_unresolved).items():
+                mapping[(year, name)] = mapping[(year, cand)]
 
     return mapping
 

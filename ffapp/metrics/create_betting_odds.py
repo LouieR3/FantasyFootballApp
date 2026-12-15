@@ -61,9 +61,12 @@ def create_betting_odds(leagues, year):
         
             settings = league.settings
 
-            leagueName = settings.name.replace(" 22/23", "")
+            # Use the registry's canonical name, not ESPN's live settings.name - a
+            # league's own ESPN name can drift (and even bake the year into itself,
+            # e.g. "2026 Family League"), which silently produced betting-odds files
+            # under a name the pages never looked up.
+            leagueName = league_config["name"]
             fileName = leagueName + " " + str(year) + " Betting Odds"
-            file = leagueName + ".xlsx"
 
             # team_owners = [team.owners for team in league.teams]
             team_names = [team.team_name for team in league.teams]

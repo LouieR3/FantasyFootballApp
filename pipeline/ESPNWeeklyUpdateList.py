@@ -17,6 +17,7 @@ import math
 import numpy as np
 import random
 import openpyxl
+import runpy
 from ffapp import league_registry as registry
 from ffapp.metrics.monte_carlo_odds import (
     calculate_team_stats, 
@@ -603,20 +604,54 @@ for league_config in leagues:
         print(f"Details: {str(e)}")
         continue  # Move to the next league
 
-# all_matchups_df = get_weeks_matchups(leagues, year)
-# try:
-#     current_matchups = pd.read_csv(f"{DATA_DIR}/all_matchups.csv")
-#     all_matchups_df = pd.concat([current_matchups, all_matchups_df]).drop_duplicates().reset_index(drop=True)
-#     all_matchups_df["Home Predicted Score"] = all_matchups_df["Home Predicted Score"].round(2)
-#     all_matchups_df["Away Predicted Score"] = all_matchups_df["Away Predicted Score"].round(2)
-#     all_matchups_df["Predicted Winner"] = all_matchups_df.apply(lambda row: row["Home Team"] if row["Home Predicted Score"] > row["Away Predicted Score"] else (row["Away Team"] if row["Away Predicted Score"] > row["Home Predicted Score"] else "Tie"), axis=1)
-#     all_matchups_df["Actual Winner"] = all_matchups_df.apply(lambda row: row["Home Team"] if row["Home Score"] > row["Away Score"] else (row["Away Team"] if row["Away Score"] > row["Home Score"] else "Tie"), axis=1)
-#     print("Merged with existing all_matchups.csv")
-#     print(all_matchups_df)
-#     all_matchups_df.to_csv(f"{DATA_DIR}/all_matchups.csv", index=False)
-# except FileNotFoundError:
-#     print("No existing all_matchups.csv found, creating a new one.")
+# --------------------------------------------------------------------------------------
+# CURRENT WEEK RESULTS
+# Appends the most recently completed week's box scores for every league to
+# data/all_matchups.csv (ffapp/espn/all_matchups.py's get_weeks_matchups).
+# This used to silently no-op: a single league's box_scores failure made that
+# function `return None` for the whole batch, and its own week number came
+# from ESPN's `league.current_week` rather than the scores-based week_utils
+# logic the rest of this script uses - both fixed 2026-12-14. Isolated in its
+# own try - a failure here must not block create_betting_odds/rebuild_aggregates
+# below.
+# --------------------------------------------------------------------------------------
+try:
+    all_matchups_df = get_weeks_matchups(leagues, year)
+    if all_matchups_df is not None and not all_matchups_df.empty:
+        try:
+            current_matchups = pd.read_csv(f"{DATA_DIR}/all_matchups.csv")
+            all_matchups_df = pd.concat([current_matchups, all_matchups_df])
+        except FileNotFoundError:
+            print("No existing all_matchups.csv found, creating a new one.")
+        all_matchups_df = all_matchups_df.drop_duplicates(
+            subset=['League', 'Year', 'Week', 'Home Team', 'Away Team'], keep='last'
+        ).reset_index(drop=True)
+        all_matchups_df["Home Predicted Score"] = all_matchups_df["Home Predicted Score"].round(2)
+        all_matchups_df["Away Predicted Score"] = all_matchups_df["Away Predicted Score"].round(2)
+        all_matchups_df["Predicted Winner"] = all_matchups_df.apply(lambda row: row["Home Team"] if row["Home Predicted Score"] > row["Away Predicted Score"] else (row["Away Team"] if row["Away Predicted Score"] > row["Home Predicted Score"] else "Tie"), axis=1)
+        all_matchups_df["Actual Winner"] = all_matchups_df.apply(lambda row: row["Home Team"] if row["Home Score"] > row["Away Score"] else (row["Away Team"] if row["Away Score"] > row["Home Score"] else "Tie"), axis=1)
+        all_matchups_df.to_csv(f"{DATA_DIR}/all_matchups.csv", index=False)
+        print(f"Updated all_matchups.csv with {len(all_matchups_df)} total rows")
+    else:
+        print("No current-week matchups fetched; all_matchups.csv left unchanged")
+except Exception as e:
+    print(f"current week results skipped: {type(e).__name__}: {e}")
+# --------------------------------------------------------------------------------------
 
 create_betting_odds(leagues, year)
+
+# --------------------------------------------------------------------------------------
+# CROSS-LEAGUE AGGREGATES
+# Rebuilds data/all_playoff_dfs.csv / all_playoffs_with_predictions.csv from
+# the league workbooks just written above - offline, no ESPN calls. Per
+# pipeline/rebuild_aggregates.py's own docstring: "Run it after any weekly
+# update." Isolated in its own try so a failure here isn't mistaken for the
+# ESPN pull above failing.
+# --------------------------------------------------------------------------------------
+try:
+    runpy.run_path(_os.path.join(_d, 'pipeline', 'rebuild_aggregates.py'), run_name='__main__')
+except Exception as e:
+    print(f"rebuild_aggregates skipped: {type(e).__name__}: {e}")
+# --------------------------------------------------------------------------------------
 
 print("--- %s seconds ---" % (time.time() - start_time))

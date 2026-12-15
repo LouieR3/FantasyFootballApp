@@ -9,6 +9,7 @@ import pandas as pd
 import os
 from openpyxl import load_workbook
 from paths import DATA_DIR
+from ffapp.espn import week_utils
 
 def get_all_matchups(leagues, years):    
     # Initialize an empty list to store all playoff data
@@ -143,7 +144,21 @@ def get_years_matchups(league, year):
 
     return all_matchups_df
 
-def get_weeks_matchups(leagues, year):  
+def get_weeks_matchups(leagues, year):
+    """Last completed week's box scores for every league, as one DataFrame.
+
+    Used to append the most recent week's results to data/all_matchups.csv
+    after a weekly update. Two bugs fixed here (2026-12-14):
+    - `week` used to come from ESPN's own `league.current_week - 1`, which
+      disagreed with the scores-based week_utils logic the rest of the
+      pipeline uses and could be off - now derived from each league's own
+      scores_df like ESPNWeeklyUpdateList.py does.
+    - a single league's box_scores failure used to `return None`, silently
+      dropping every other league's results for the week too. Now it's
+      `continue`, matching get_all_matchups/get_years_matchups above.
+    `league_name` stays the registry's canonical name (league_config['name'])
+    rather than ESPN's live settings.name - see CLAUDE.md Hard rule 4.
+    """
     # Initialize an empty list to store all playoff data
     combined_matchups_dfs = []
 
@@ -157,21 +172,26 @@ def get_weeks_matchups(leagues, year):
         # Instantiate the league object for the current year
         try:
             league = League(league_id=league_id, year=year, espn_s2=espn_s2, swid=swid)
-            league_name = league.settings.name
-            week = league.current_week - 1
-            print(league.settings)
+            team_names = [team.team_name for team in league.teams]
+            team_scores = [team.scores for team in league.teams]
+            scores_df = pd.DataFrame(team_scores, index=team_names)
+            week = week_utils.completed_weeks(scores_df)
         except Exception as e:
             print(f"Error initializing league {league_name} for year {year}: {e}")
             continue
-        
+
+        if week < 1:
+            print(f"Skipping {league_name}: no completed weeks yet")
+            continue
+
         print(f"Processing league: {league_name}, year: {year}, week: {week}")
-        
+
         try:
             matchups = league.box_scores(week=week)
         except Exception as e:
-            # print(f"Error fetching box scores for league {league_name}, year {year}, week {week}: {e}")
-            return None
-        print(f"Fetched {len(matchups)} matchups for week {week} of {league_name} ({year})")  
+            print(f"Error fetching box scores for league {league_name}, year {year}, week {week}: {e}")
+            continue
+        print(f"Fetched {len(matchups)} matchups for week {week} of {league_name} ({year})")
         # Prepare data for the current week's matchups
         matchup_data = []
         for matchup in matchups:

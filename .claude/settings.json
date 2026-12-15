@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tools/check_league_access.py)",
+      "Bash(python tools/check_league_access.py *)",
+      "Bash(python3 tools/check_league_access.py)",
+      "Bash(python3 tools/check_league_access.py *)",
+      "Bash(python tools/smoke_pages.py)",
+      "Bash(python3 tools/smoke_pages.py)"
+    ],
+    "deny": [
+      "Read(**/.streamlit/secrets.toml)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/after_config_edit.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

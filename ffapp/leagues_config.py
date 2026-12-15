@@ -56,8 +56,8 @@ LEAGUES_METADATA = [
     {"name": "Ross' Fantasy League", "s2_key": "ayush_s2_2026", "swid_key": "ayush_swid_2026"},
     {"name": "Amanda's League", "s2_key": "amanda_s2", "swid_key": "amanda_swid"},
     {"name": "Board Fantasy Football", "s2_key": "nolan_s2", "swid_key": "nolan_swid"},
-    {"name": "The Goofy Goobers", "s2_key": "prahlad2_s2", "swid_key": "prahlad2_s2"},
-    {"name": "Campers and Skiers and Prahlad", "s2_key": "prahlad_s2", "swid_key": "prahlad_swid"},
+    {"name": "The Goofy Goobers", "s2_key": "prahlad2_s2", "swid_key": "prahlad_swid"},
+    {"name": "Campers and Skiers and Prahlad", "s2_key": "prahlad2_s2", "swid_key": "prahlad_swid"},
     {"name": "Ketkar Fantasy Football 2026", "s2_key": "ayush_league2_s2", "swid_key": "ayush_league2_swid"},
     {"name": "AGP 30", "s2_key": "quentin_s2", "swid_key": "quentin_swid"},
 ]

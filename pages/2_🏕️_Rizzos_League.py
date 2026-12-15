@@ -15,8 +15,8 @@ def app():
     from ffapp.ui.playoffNum import playoff_num
 
     league_id = 47829282
-    espn_s2=CRED["louie_s2"]
-    swid=CRED["louie_swid"]
+    espn_s2=CRED["prahlad2_s2"]
+    swid=CRED["prahlad_swid"]
     # Seasons with data on file - no hard-coded list to keep in sync
     year_options = available_years("Campers and Skiers and Prahlad")
     if not year_options:

@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
+logs/
 
 # Gzipped CSVs are ignored by default, but the weekly roster snapshots are real
 # committed data, not build output - the app reads them straight from the repo on
