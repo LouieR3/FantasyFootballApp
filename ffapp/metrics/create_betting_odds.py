@@ -18,12 +18,13 @@ import numpy as np
 import random
 import openpyxl
 from ffapp.metrics.monte_carlo_odds import (
-    calculate_team_stats, 
-    simulate_remaining_season, 
+    calculate_team_stats,
+    simulate_remaining_season,
     create_summary_dataframes,
     add_weekly_analysis_to_main,
     retrieve_odds_dfs
 )
+from ffapp.espn import week_utils
 from paths import ODDS_DIR
 
 
@@ -78,24 +79,28 @@ def create_betting_odds(leagues, year):
                 schedules.append(schedule)
 
 
-            # Store data in DataFrames 
+            # Store data in DataFrames
             scores_df = pd.DataFrame(team_scores, index=team_names)
 
-            # Calculate current week
-            zero_week = (scores_df == 0.0).all(axis=0)
-            if zero_week.any():
-                current_week = zero_week.idxmax() +1
-            else:
-                current_week = scores_df.shape[1]
+            current_week = week_utils.current_week(scores_df)
             schedules_df = pd.DataFrame(schedules, index=team_names)
             records_df = pd.DataFrame(index=team_names, columns=team_names)
 
             # Fill diagonal with team names
-            records_df.fillna('', inplace=True) 
+            records_df.fillna('', inplace=True)
 
             teams= league.teams
             reg_season_count = settings.reg_season_count
             num_playoff_teams = settings.playoff_team_count
+
+            # Betting odds here are all regular-season framing ("make the
+            # playoffs" / "finish 1st" / "finish last") - once the bracket is
+            # set that's decided, so stop regenerating and leave the last
+            # pre-playoff file as the final snapshot.
+            if week_utils.regular_season_over(scores_df, reg_season_count):
+                print(f"  {league_config['name']}: regular season over, leaving existing betting odds file as-is")
+                continue
+
             # Then use them step by step in your existing code
             team_stats = calculate_team_stats(teams, scores_df, current_week, reg_season_count)
             final_records, playoff_makes, last_place_finishes, seed_counts = simulate_remaining_season(

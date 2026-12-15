@@ -20,11 +20,13 @@ import openpyxl
 import runpy
 from ffapp import league_registry as registry
 from ffapp.metrics.monte_carlo_odds import (
-    calculate_team_stats, 
-    simulate_remaining_season, 
+    calculate_team_stats,
+    simulate_remaining_season,
     create_summary_dataframes,
     add_weekly_analysis_to_main,
-    calculate_remaining_schedule_difficulty
+    calculate_remaining_schedule_difficulty,
+    simulate_playoff_bracket,
+    create_playoff_bracket_summary,
 )
 from ffapp.espn.all_matchups import get_weeks_matchups
 from ffapp.metrics.create_betting_odds import create_betting_odds
@@ -93,11 +95,13 @@ leagues = get_leagues_for_year(year)
 
 # Loop through each league configuration
 for league_config in leagues:
+    _league_start = time.time()
     try:
         # Resolve the id for this season: a league ESPN rebuilt keeps its old
         # id resolvable, so a hardcoded one fails silently rather than loudly.
         _lid = (registry.league_id_for(league_config["name"], league_config["year"])
                 or league_config["league_id"])
+        _step_start = time.time()
         league = League(
             league_id=_lid,
             year=league_config["year"],
@@ -105,6 +109,7 @@ for league_config in leagues:
             swid=league_config["swid"],
         )
         print(f"Processing league: {league_config['name']}")
+        print(f"  [timing] League() fetch: {time.time() - _step_start:.1f}s")
     
         settings = league.settings
 
@@ -310,6 +315,7 @@ for league_config in leagues:
         print(lpi_df)
 
         matchup_results = []
+        _step_start = time.time()
         # Iterate through each week's matchups
         for week in range(1, current_week):
             matchups = league.scoreboard(week)
@@ -340,6 +346,7 @@ for league_config in leagues:
                 }
                 # Append the dictionary to the list
                 matchup_results.append(matchup_result)
+        print(f"  [timing] scoreboard() x{current_week - 1} weeks: {time.time() - _step_start:.1f}s")
         # Convert the list of matchup results to a DataFrame
         matchup_results_df = pd.DataFrame(matchup_results)
         # Find the biggest upsets based on LPI difference
@@ -362,6 +369,18 @@ for league_config in leagues:
         # print(odds_df)
 
         playoff_df = None   # set below once playoff rounds have been played
+
+        # Regular-season-projection sheets (Playoff Odds, Betting Odds via
+        # create_betting_odds.py, Remaining Schedule Difficulty, Playoff Odds
+        # By Week) stop meaning anything once the bracket is set - there's no
+        # more "remaining schedule" or "will they make it" once that's
+        # decided. Computed unconditionally (cheap, no extra ESPN calls) so
+        # it's available below regardless of whether any playoff week has
+        # actually finished yet.
+        season_over = week_utils.regular_season_over(scores_df, settings.reg_season_count)
+        playoff_teams_seeded = [
+            team.team_name for team in league.standings_weekly(settings.reg_season_count)
+        ][:settings.playoff_team_count]
 
         # Only report playoff rounds that have actually been played. The old
         # `current_week > reg_season_count` test fired before the first playoff
@@ -537,51 +556,73 @@ for league_config in leagues:
         records_df.to_excel(writer, sheet_name='Schedule Grid')
         schedule_rank_df.to_excel(writer, sheet_name='Wins Against Schedule')
         rank_df.to_excel(writer, sheet_name='Expected Wins')
-        # if current_week <= settings.reg_season_count:
-        teams= league.teams
+        teams = league.teams
         reg_season_count = settings.reg_season_count
         num_playoff_teams = settings.playoff_team_count
-        # Then use them step by step in your existing code
+        _step_start = time.time()
         team_stats = calculate_team_stats(teams, scores_df, current_week, reg_season_count)
-        final_records, playoff_makes, last_place_finishes, seed_counts = simulate_remaining_season(
-            teams, team_stats, current_week, reg_season_count, num_playoff_teams
-        )
-        summary_df, seed_df = create_summary_dataframes(
-            team_stats, final_records, playoff_makes, last_place_finishes, seed_counts, num_playoff_teams, 1000, len(teams), reg_season_count
-        )
-        # print(summary_df)
-        summary_df = (
-            summary_df.sort_values('Playoff_Chance_Pct', ascending=False)
-            .reset_index(drop=True)
-            .set_index("Team")
-        )
-        # print(seed_df)
 
-        remaining_schedue_df = calculate_remaining_schedule_difficulty(
-            team_stats, schedules_df, lpi_df, current_week, reg_season_count
-        )
-
-        seed_df = (
-            seed_df.sort_values('Chance of Making Playoffs', ascending=False)
+        if not season_over:
+            # Regular season still in progress: everything below is a
+            # projection of the *remaining regular season* (who makes the
+            # playoffs, what seed, how hard what's left is) - see
+            # CLAUDE.md/the playoff-bracket-odds section below for why this
+            # stops once the bracket is set.
+            final_records, playoff_makes, last_place_finishes, seed_counts = simulate_remaining_season(
+                teams, team_stats, current_week, reg_season_count, num_playoff_teams
+            )
+            summary_df, seed_df = create_summary_dataframes(
+                team_stats, final_records, playoff_makes, last_place_finishes, seed_counts, num_playoff_teams, 1000, len(teams), reg_season_count
+            )
+            summary_df = (
+                summary_df.sort_values('Playoff_Chance_Pct', ascending=False)
                 .reset_index(drop=True)
                 .set_index("Team")
-        )
+            )
 
-        # Or use the integrated function for full output
-        weekly_df = add_weekly_analysis_to_main(
-            teams, scores_df, reg_season_count, num_playoff_teams, current_week,
-            cached=cached_weekly_df
-        )
-        seed_df.to_excel(writer, sheet_name='Playoff Odds')
-        weekly_df.to_excel(writer, sheet_name='Playoff Odds By Week')
-        remaining_schedue_df.to_excel(writer, sheet_name='Remaining Schedule Difficulty')
-        summary_df.to_excel(writer, sheet_name='Record Odds')
+            remaining_schedue_df = calculate_remaining_schedule_difficulty(
+                team_stats, schedules_df, lpi_df, current_week, reg_season_count
+            )
+
+            seed_df = (
+                seed_df.sort_values('Chance of Making Playoffs', ascending=False)
+                    .reset_index(drop=True)
+                    .set_index("Team")
+            )
+
+            # Or use the integrated function for full output
+            weekly_df = add_weekly_analysis_to_main(
+                teams, scores_df, reg_season_count, num_playoff_teams, current_week,
+                cached=cached_weekly_df
+            )
+            seed_df.to_excel(writer, sheet_name='Playoff Odds')
+            weekly_df.to_excel(writer, sheet_name='Playoff Odds By Week')
+            remaining_schedue_df.to_excel(writer, sheet_name='Remaining Schedule Difficulty')
+            summary_df.to_excel(writer, sheet_name='Record Odds')
+        else:
+            # Regular season is over and the bracket is set: simulate the
+            # bracket itself (see monte_carlo_odds.simulate_playoff_bracket)
+            # instead of "will they make the playoffs" projections.
+            advance_counts, championship_counts, round_names, total_rounds = simulate_playoff_bracket(
+                teams, team_stats, playoff_teams_seeded, scores_df, reg_season_count,
+                settings.playoff_matchup_period_length, num_simulations=1000
+            )
+            bracket_df = create_playoff_bracket_summary(
+                playoff_teams_seeded, advance_counts, championship_counts, round_names, total_rounds, 1000
+            )
+            bracket_df.to_excel(writer, sheet_name='Playoff Bracket Odds', index=False)
+
+        print(f"  [timing] team_stats + simulation ({'regular season' if not season_over else 'playoff bracket'}): "
+              f"{time.time() - _step_start:.1f}s")
+
         lpi_df.to_excel(writer, sheet_name='Louie Power Index')
         lpi_weekly_df.to_excel(writer, sheet_name='LPI By Week')
         upsets_df.to_excel(writer, sheet_name='Biggest Upsets')
         if playoff_df is not None:
             playoff_df.to_excel(writer, sheet_name='Playoff Results', index=False)
+        _step_start = time.time()
         writer.close()
+        print(f"  [timing] Excel write: {time.time() - _step_start:.1f}s")
         # --------------------------------------------------------------------------------------
 
         # --------------------------------------------------------------------------------------
@@ -593,15 +634,19 @@ for league_config in leagues:
         # Isolated in its own try - a transaction failure must not lose the
         # workbook that was just written above.
         # --------------------------------------------------------------------------------------
+        _step_start = time.time()
         try:
             transactions.build_season(league, leagueName, year)
         except Exception as e:
             print(f"  transactions skipped for {leagueName}: {type(e).__name__}: {e}")
+        print(f"  [timing] transactions.build_season: {time.time() - _step_start:.1f}s")
         # --------------------------------------------------------------------------------------
+        print(f"  [timing] TOTAL for {league_config['name']}: {time.time() - _league_start:.1f}s")
     except Exception as e:
         # Handle errors, such as the league not existing
         print(f"Error: League '{league_config['name']}' for year {league_config['year']} does not exist or could not be loaded.")
         print(f"Details: {str(e)}")
+        print(f"  [timing] TOTAL for {league_config['name']} (failed): {time.time() - _league_start:.1f}s")
         continue  # Move to the next league
 
 # --------------------------------------------------------------------------------------

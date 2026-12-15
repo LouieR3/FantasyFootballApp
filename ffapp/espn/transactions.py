@@ -45,6 +45,7 @@ while _d != _os.path.dirname(_d) and not _os.path.exists(_os.path.join(_d, 'path
 _sys.path.insert(0, _d)
 
 import os
+import time
 from collections import defaultdict
 
 import pandas as pd
@@ -141,12 +142,15 @@ def pull_weekly_rosters(league, league_name, year, through_week=None):
     owner_cache = {t.team_name: owner_id_for(league, t) for t in league.teams}
 
     rows = []
+    _pull_start = time.time()
     for week in range(stable_cutoff + 1, last + 1):
+        _week_start = time.time()
         try:
             boxes = league.box_scores(week=week)
         except Exception as e:                      # a single bad week must not
             say(f"    week {week}: box_scores failed ({e})")   # kill the pull
             continue
+        say(f"    week {week}: box_scores fetched in {time.time() - _week_start:.1f}s")
         for box in boxes:
             for team, lineup in ((box.home_team, box.home_lineup),
                                  (box.away_team, box.away_lineup)):
@@ -172,7 +176,8 @@ def pull_weekly_rosters(league, league_name, year, through_week=None):
     df = pd.concat([cached, fresh], ignore_index=True) if not cached.empty else fresh
     fetched_weeks = fresh['Week'].nunique() if len(fresh) else 0
     say(f"    rosters: {len(df)} player-weeks over {df['Week'].nunique() if len(df) else 0} weeks "
-          f"(reg_season={reg}, {fetched_weeks} fetched, {stable_cutoff} reused from disk)")
+          f"(reg_season={reg}, {fetched_weeks} fetched, {stable_cutoff} reused from disk) "
+          f"in {time.time() - _pull_start:.1f}s")
     return df
 
 
@@ -199,14 +204,18 @@ def pull_activity(league, league_name, year, page_size=25, max_pages=200):
     """
     rows, seen = [], set()
     offset = 0
+    _pull_start = time.time()
+    pages_fetched = 0
     for _ in range(max_pages):
         try:
             page = league.recent_activity(size=page_size, offset=offset)
         except Exception as e:
             if offset == 0:
                 # 404 here is the expected outcome for any completed season.
+                say(f"    activity: 0 pages (404) in {time.time() - _pull_start:.1f}s")
                 return pd.DataFrame(columns=MOVE_COLUMNS), _activity_note(e)
             break                                    # partial log beats none
+        pages_fetched += 1
         if not page:
             break
         new = 0
@@ -234,6 +243,8 @@ def pull_activity(league, league_name, year, page_size=25, max_pages=200):
 
     df = pd.DataFrame(rows)
     note = '' if len(df) else 'no transactions reported for this season'
+    say(f"    activity: {pages_fetched} pages ({'capped at max_pages' if pages_fetched >= max_pages else 'exhausted'}) "
+        f"in {time.time() - _pull_start:.1f}s")
     return df, note
 
 
@@ -398,6 +409,7 @@ def build_season(league, league_name, year, through_week=None, write=True):
 
     Returns ``(rosters, moves, note)``.
     """
+    _build_start = time.time()
     say(f"  {league_name} {year}")
     rosters = pull_weekly_rosters(league, league_name, year, through_week)
     if rosters.empty:
@@ -417,6 +429,7 @@ def build_season(league, league_name, year, through_week=None, write=True):
         os.makedirs(TRANSACTIONS_DIR, exist_ok=True)
         rosters.to_csv(weekly_roster_file(league_name, year), index=False)
         moves.to_csv(moves_file(league_name, year), index=False)
+    say(f"    build_season total: {time.time() - _build_start:.1f}s")
     return rosters, moves, note
 
 

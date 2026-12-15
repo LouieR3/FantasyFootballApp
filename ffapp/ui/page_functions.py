@@ -243,9 +243,14 @@ def display_playoff_odds(file, league_id, espn_s2, swid, year):
     Parameters:
     - file (str): Path to the Excel file.
     """
+    if "Playoff Odds" not in sheet_names(file):
+        st.header('Playoff Odds')
+        st.info("Regular season is over - see Playoff Bracket Simulation below.")
+        return
+
     st.header('Playoff Odds')
     st.write("This chart shows what each team's odds are of getting each place in the league based on the history of each team's scores this year. It does not take projections or byes into account. It uses the team's scoring data to run 10,000 monte carlo simulations of each matchup given a team's average score and standard deviation.")
-    
+
     # Read the Playoff Odds sheet
     df = load_sheet(file, "Playoff Odds")
     df = df.set_index("Team")
@@ -294,6 +299,37 @@ def display_playoff_odds(file, league_id, espn_s2, swid, year):
     except:
         print("No Record Predictions Yet")
 
+def display_playoff_bracket_simulation(file):
+    """
+    Displays the simulated playoff bracket (round-by-round advancement odds
+    and championship probability) once the regular season is over and the
+    bracket is set. No-op if the league is still mid-regular-season (the
+    'Playoff Bracket Odds' sheet only exists once pipeline/ESPNWeeklyUpdateList.py
+    has switched that league over - see ffapp/metrics/monte_carlo_odds.py's
+    simulate_playoff_bracket).
+
+    Parameters:
+    - file (str): Path to the Excel file.
+    """
+    if "Playoff Bracket Odds" not in sheet_names(file):
+        return
+
+    st.header('Playoff Bracket Simulation')
+    st.write("Odds of each team reaching, and winning, each playoff round - 1,000 Monte Carlo "
+             "simulations of the actual bracket (not the regular season), using each team's "
+             "scoring history. A round that's already been played shows its real outcome "
+             "(100%/0%); future rounds are simulated.")
+
+    df = load_sheet(file, "Playoff Bracket Odds")
+    df = df.set_index("Team")
+
+    reach_cols = [col for col in df.columns if col.startswith("Reached ")]
+    styled_df = df.style.background_gradient(
+        cmap="RdYlGn", vmin=0, vmax=100, subset=reach_cols + ["Championship_Probability"]
+    ).format("{:.1f}", subset=reach_cols + ["Championship_Probability"])
+
+    st.dataframe(styled_df, height=table_height(len(df)))
+
 def display_playoff_odds_by_week(file):
     """
     Displays the Playoff Odds table with formatting in Streamlit.
@@ -301,11 +337,14 @@ def display_playoff_odds_by_week(file):
     Parameters:
     - file (str): Path to the Excel file.
     """
+    if "Playoff Odds By Week" not in sheet_names(file):
+        return
+
     st.header('Playoff Odds By Week')
     st.write("How each team's playoff odds have moved week to week, so you can see whose season is "
              "trending up or down. Each week's number is what the simulations gave that team using "
              "only the games played up to that point.")
-    
+
     # Read the Playoff Odds sheet
     df = load_sheet(file, "Playoff Odds By Week")
     
@@ -352,6 +391,9 @@ def display_playoff_odds_by_week(file):
     # st.dataframe(formatted_df, height=height)
 
 def display_remaining_schedule_difficulty(file):
+    if "Remaining Schedule Difficulty" not in sheet_names(file):
+        return
+
     st.header('Remaining Schedule Difficulty')
     st.write("This table shows the average Louie Power Index (LPI) of each team's remaining opponents for the rest of the season. A higher average LPI indicates a tougher remaining schedule, while a lower average LPI suggests an easier path ahead.")
 

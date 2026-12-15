@@ -10,6 +10,7 @@ from espn_api.football import League
 from collections import defaultdict
 import warnings
 from paths import LEAGUES_DIR
+from ffapp.espn import week_utils
 warnings.filterwarnings('ignore')
 
 def create_results_dataframe(teams, scores_df, current_week):
@@ -863,529 +864,162 @@ def analyze_remaining_schedule(team_stats, schedules_df, lpi_df, current_week, r
     
     return schedule_df
 
-def simulate_playoffs(teams, team_stats, current_week, reg_season_count, num_playoff_teams, num_simulations=1000):
+def get_round_name(num_teams_remaining):
+    """Name a playoff round by how many teams are in it, e.g. 7 -> "Quarter
+    Final". Same convention as the real "Playoff Results" sheet (see the
+    per-league loop in pipeline/ESPNWeeklyUpdateList.py) so the two sheets use
+    matching round names.
     """
-    Simulate playoff outcomes starting from the first playoff week.
-    Only runs if current_week > reg_season_count (playoffs have started).
-    
-    Args:
-        teams: List of team objects from ESPN API
-        team_stats: Dictionary of team statistics
-        current_week: Current week number
-        reg_season_count: Number of regular season games
-        num_playoff_teams: Number of teams in playoffs
-        num_simulations: Number of Monte Carlo simulations
-    
-    Returns:
-        tuple: (final_placements, placement_counts, round_matchups) - playoff placement probabilities and matchup predictions
-    """
-    
-    # Check if we're in the playoffs
-    if current_week <= reg_season_count:
-        print(f"Current week {current_week} is still regular season. Playoffs start at week {reg_season_count + 1}.")
-        return None, None, None
-    
-    # Determine playoff teams based on regular season standings
-    playoff_teams = []
-    for team_idx, team in enumerate(teams):
-        # Get regular season record
-        reg_season_outcomes = team.outcomes[:reg_season_count]
-        wins = sum(1 for outcome in reg_season_outcomes if outcome == 'W')
-        losses = sum(1 for outcome in reg_season_outcomes if outcome == 'L')
-        ties = sum(1 for outcome in reg_season_outcomes if outcome == 'T')
-        
-        total_games = wins + losses + ties
-        win_pct = (wins + 0.5 * ties) / total_games if total_games > 0 else 0
-        
-        playoff_teams.append({
-            'team_name': team.team_name,
-            'team_obj': team,
-            'wins': wins,
-            'losses': losses,
-            'ties': ties,
-            'win_pct': win_pct,
-            'points_for': team_stats[team.team_name]['total_points']
-        })
-    
-    # Sort by wins + ties, then points to determine playoff seeding
-    playoff_teams.sort(key=lambda x: (x['wins'] + 0.5 * x['ties'], x['points_for']), reverse=True)
-    playoff_teams = playoff_teams[:num_playoff_teams]
-    
-    # Storage for simulation results
-    from collections import defaultdict
-    placement_counts = defaultdict(lambda: defaultdict(int))
-    final_placements = defaultdict(list)
-    
-    # Track matchup frequencies for each round
-    round_matchups = {
-        'round_1': defaultdict(int),  # First round (quarterfinals/semifinals depending on bracket)
-        'round_2': defaultdict(int),  # Second round (semifinals/finals)
-        'finals': defaultdict(int)     # Championship
-    }
-    
-    # Get playoff weeks (weeks after regular season)
-    playoff_start_week = reg_season_count + 1
-    total_weeks = len(teams[0].schedule)
-    playoff_weeks = list(range(playoff_start_week - 1, total_weeks))  # -1 for 0-indexing
-    
-    for sim in range(num_simulations):
-        # Initialize playoff bracket tracking
-        # Track each team's playoff record and points
-        playoff_records = {}
-        for pteam in playoff_teams:
-            playoff_records[pteam['team_name']] = {
-                'playoff_wins': 0,
-                'playoff_losses': 0,
-                'playoff_points': 0,
-                'eliminated': False,
-                'round_eliminated': None
-            }
-        
-        round_num = 0
-        
-        # Simulate each playoff week
-        for week_idx in playoff_weeks:
-            round_num += 1
-            active_teams = [name for name, rec in playoff_records.items() if not rec['eliminated']]
-            
-            if week_idx >= current_week - 1:  # Future weeks need simulation
-                # Determine matchups for this week based on playoff bracket
-                week_matchups = []
-                used_teams = set()
-                
-                for pteam in playoff_teams:
-                    team_name = pteam['team_name']
-                    if team_name in used_teams or playoff_records[team_name]['eliminated']:
-                        continue
-                    
-                    team_obj = pteam['team_obj']
-                    if week_idx < len(team_obj.schedule):
-                        opponent = team_obj.schedule[week_idx]
-                        opponent_name = opponent.team_name
-                        
-                        # Only count matchup if opponent is also in playoffs and not eliminated
-                        if opponent_name in playoff_records and not playoff_records[opponent_name]['eliminated']:
-                            if opponent_name not in used_teams:
-                                matchup_tuple = tuple(sorted([team_name, opponent_name]))
-                                week_matchups.append((team_name, opponent_name))
-                                used_teams.add(team_name)
-                                used_teams.add(opponent_name)
-                                
-                                # Track matchup frequency by round
-                                if round_num == 1:
-                                    round_matchups['round_1'][matchup_tuple] += 1
-                                elif round_num == 2:
-                                    round_matchups['round_2'][matchup_tuple] += 1
-                                elif round_num == 3 or len(active_teams) == 2:
-                                    round_matchups['finals'][matchup_tuple] += 1
-                
-                # Simulate each playoff matchup
-                for team1_name, team2_name in week_matchups:
-                    team1_stats = team_stats[team1_name]
-                    team2_stats = team_stats[team2_name]
-                    
-                    # Generate scores
-                    team1_score = max(0, np.random.normal(team1_stats['avg_score'], team1_stats['score_std']))
-                    team2_score = max(0, np.random.normal(team2_stats['avg_score'], team2_stats['score_std']))
-                    
-                    # Update playoff records
-                    if team1_score > team2_score:
-                        playoff_records[team1_name]['playoff_wins'] += 1
-                        playoff_records[team2_name]['playoff_losses'] += 1
-                        playoff_records[team2_name]['eliminated'] = True
-                        playoff_records[team2_name]['round_eliminated'] = round_num
-                    else:
-                        playoff_records[team2_name]['playoff_wins'] += 1
-                        playoff_records[team1_name]['playoff_losses'] += 1
-                        playoff_records[team1_name]['eliminated'] = True
-                        playoff_records[team1_name]['round_eliminated'] = round_num
-                    
-                    playoff_records[team1_name]['playoff_points'] += team1_score
-                    playoff_records[team2_name]['playoff_points'] += team2_score
-            
-            else:  # Past weeks - use actual results
-                for pteam in playoff_teams:
-                    team_name = pteam['team_name']
-                    team_obj = pteam['team_obj']
-                    
-                    if week_idx < len(team_obj.outcomes):
-                        outcome = team_obj.outcomes[week_idx]
-                        score = team_obj.scores[week_idx] if week_idx < len(team_obj.scores) else 0
-                        
-                        playoff_records[team_name]['playoff_points'] += score
-                        
-                        if outcome == 'W':
-                            playoff_records[team_name]['playoff_wins'] += 1
-                        elif outcome == 'L':
-                            playoff_records[team_name]['playoff_losses'] += 1
-                            playoff_records[team_name]['eliminated'] = True
-                            playoff_records[team_name]['round_eliminated'] = round_num
-        
-        # Determine final playoff placements
-        playoff_standings = []
-        for team_name, record in playoff_records.items():
-            playoff_standings.append({
-                'team': team_name,
-                'playoff_wins': record['playoff_wins'],
-                'playoff_points': record['playoff_points']
-            })
-        
-        # Sort by playoff wins (descending), then playoff points
-        playoff_standings.sort(key=lambda x: (x['playoff_wins'], x['playoff_points']), reverse=True)
-        
-        # Record placements
-        for idx, team_data in enumerate(playoff_standings):
-            placement = idx + 1
-            team_name = team_data['team']
-            placement_counts[team_name][placement] += 1
-            final_placements[team_name].append(placement)
-    
-    return final_placements, placement_counts, round_matchups, playoff_teams
-
-
-def create_playoff_summary_dataframes(playoff_teams, final_placements, placement_counts, num_simulations, num_playoff_teams):
-    """
-    Create summary dataframes for playoff simulations.
-    
-    Args:
-        playoff_teams: List of teams in playoffs with their stats
-        final_placements: Dictionary of final placement lists per team
-        placement_counts: Dictionary of placement counts per team
-        num_simulations: Number of simulations run
-        num_playoff_teams: Number of teams in playoffs
-    
-    Returns:
-        pd.DataFrame: Playoff placement probabilities
-    """
-    
-    placement_data = []
-    
-    for pteam in playoff_teams:
-        team_name = pteam['team_name']
-        row = {'Team': team_name}
-        
-        # Add probability for each playoff placement
-        for place in range(1, num_playoff_teams + 1):
-            place_pct = (placement_counts[team_name][place] / num_simulations) * 100
-            place_suffix = get_ordinal_suffix(place)
-            row[f'{place}{place_suffix} Place'] = round(place_pct, 1)
-        
-        # Add championship probability (1st place)
-        row['Championship_Probability'] = row['1st Place']
-        
-        placement_data.append(row)
-    
-    placement_df = pd.DataFrame(placement_data)
-    
-    # Sort by championship probability
-    placement_df = placement_df.sort_values('Championship_Probability', ascending=False).reset_index(drop=True)
-    
-    return placement_df
-
-
-def display_predicted_matchups(round_matchups, num_simulations):
-    """
-    Display predicted matchups for each playoff round.
-    
-    Args:
-        round_matchups: Dictionary containing matchup frequencies for each round
-        num_simulations: Total number of simulations run
-    """
-    
-    print("\n" + "="*80)
-    print("PREDICTED PLAYOFF MATCHUPS")
-    print("="*80)
-    
-    # Round 1 (Semifinals)
-    if round_matchups['round_1']:
-        print("\FIRST ROUND (QUATERS) - Matchups:")
-        print("-" * 80)
-        
-        sorted_round2 = sorted(round_matchups['round_1'].items(), key=lambda x: x[1], reverse=True)
-        
-        for matchup, count in sorted_round2[:4]:  # Show top 4 most likely matchups
-            probability = (count / num_simulations) * 100
-            team1, team2 = matchup
-            print(f"{team1:30s} vs {team2:30s} - {probability:5.1f}%")
-
-    # Round 2 (Semifinals)
-    if round_matchups['round_2']:
-        print("\nSECOND ROUND (SEMIFINALS) - Most Likely Matchups:")
-        print("-" * 80)
-        
-        sorted_round2 = sorted(round_matchups['round_2'].items(), key=lambda x: x[1], reverse=True)
-        
-        for matchup, count in sorted_round2[:4]:  # Show top 4 most likely matchups
-            probability = (count / num_simulations) * 100
-            team1, team2 = matchup
-            print(f"{team1:30s} vs {team2:30s} - {probability:5.1f}%")
-    
-    # Finals
-    if round_matchups['finals']:
-        print("\n" + "="*80)
-        print("CHAMPIONSHIP (FINALS) - Most Likely Matchups:")
-        print("-" * 80)
-        
-        sorted_finals = sorted(round_matchups['finals'].items(), key=lambda x: x[1], reverse=True)
-        
-        for matchup, count in sorted_finals[:5]:  # Show top 5 most likely final matchups
-            probability = (count / num_simulations) * 100
-            team1, team2 = matchup
-            print(f"{team1:30s} vs {team2:30s} - {probability:5.1f}%")
-    
-    print("\n" + "="*80)
-
-
-def analyze_playoffs(teams, team_stats, current_week, reg_season_count, num_playoff_teams, num_simulations=1000):
-    """
-    Convenience function to run playoff simulation and display all results.
-    
-    Args:
-        teams: List of team objects from ESPN API
-        team_stats: Dictionary of team statistics
-        current_week: Current week number
-        reg_season_count: Number of regular season games
-        num_playoff_teams: Number of teams in playoffs
-        num_simulations: Number of simulations to run
-    
-    Returns:
-        tuple: (placement_df, round_matchups) - playoff results and matchup predictions
-    """
-    
-    # Run playoff simulation
-    final_placements, placement_counts, round_matchups, playoff_teams = simulate_playoffs(
-        teams, team_stats, current_week, reg_season_count, 
-        num_playoff_teams, num_simulations
-    )
-    
-    if final_placements is None:
-        return None, None
-    
-    # Determine playoff teams
-    playoff_teams = []
-    for team in teams:
-        reg_season_outcomes = team.outcomes[:reg_season_count]
-        wins = sum(1 for outcome in reg_season_outcomes if outcome == 'W')
-        losses = sum(1 for outcome in reg_season_outcomes if outcome == 'L')
-        ties = sum(1 for outcome in reg_season_outcomes if outcome == 'T')
-        
-        total_games = wins + losses + ties
-        win_pct = (wins + 0.5 * ties) / total_games if total_games > 0 else 0
-        
-        playoff_teams.append({
-            'team_name': team.team_name,
-            'team_obj': team,
-            'wins': wins,
-            'losses': losses,
-            'ties': ties,
-            'win_pct': win_pct,
-            'points_for': team_stats[team.team_name]['total_points']
-        })
-    
-    playoff_teams.sort(key=lambda x: (x['wins'] + 0.5 * x['ties'], x['points_for']), reverse=True)
-    playoff_teams = playoff_teams[:num_playoff_teams]
-    
-    # Create summary dataframe
-    placement_df = create_playoff_summary_dataframes(
-        playoff_teams, final_placements, placement_counts, 
-        num_simulations, num_playoff_teams
-    )
-    
-    # Display results
-    print("\n" + "="*80)
-    print("PLAYOFF PLACEMENT PROBABILITIES")
-    print("="*80)
-    print(placement_df.to_string(index=False))
-    
-    # Display predicted matchups
-    display_predicted_matchups(round_matchups, num_simulations)
-    
-    return placement_df, round_matchups
-
-def main():
-    # ESPN API setup (using your provided data structure)
-    espn_s2 = CRED["louie_s2"]
-    year = 2025
-    # Pennoni Younglings
-    # league = League(league_id=1118513122, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
-    league = League(league_id=310334683, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
-    # Family League
-    # league = League(league_id=996930954, year=year, espn_s2=espn_s2, swid=CRED["louie_swid"])
-    
-    ava_s2 = CRED["ava_s2"]
-    matt_s2 = CRED["matt_s2"]
-
-    # Avas League
-    # league = League(league_id=417131856, year=year, espn_s2=ava_s2, swid=CRED["ava_swid"])
-
-    # Matts League
-    # league = League(league_id=261375772, year=year, espn_s2=matt_s2, swid=CRED["matt_swid"])
-
-    # Hannahs League
-    # hannah_s2 = CRED["hannah_s2"]
-    # league = League(league_id=1399036372, year=2025, espn_s2=hannah_s2, swid=CRED["hannah_swid"])
-
-    # # EBC League
-    # league = League(
-    #     league_id=1118513122,
-    #     year=year,
-    #     espn_s2=espn_s2,
-    #     swid=CRED["louie_swid"],
-    # )
-    # hannah_s2 = CRED["hannah_s2"]
-    # league = League(league_id=1399036372, year=2025, espn_s2=hannah_s2, swid=CRED["hannah_swid"])
-
-    # Las League
-    league = League(league_id=1049459, year=year, espn_s2=CRED["la_s2"], swid=CRED["la_swid"])
-
-    # League settings
-    settings = league.settings
-    reg_season_count = settings.reg_season_count
-    num_playoff_teams = settings.playoff_team_count
-    
-    # Get teams and data
-    teams = league.teams
-    team_scores = [team.scores for team in teams]
-    team_owners = [team.owners[0]['id'] for team in teams]
-    team_names = [team.team_name for team in league.teams]
-    
-    # Create scores DataFrame
-    scores_df = pd.DataFrame(team_scores, index=team_owners)
-    
-    # Calculate current week
-    zero_week = (scores_df == 0.0).all(axis=0)
-    if zero_week.any():
-        current_week = zero_week.idxmax() +1
+    if num_teams_remaining >= 5:
+        return "Quarter Final"
+    elif num_teams_remaining >= 3:
+        return "Semi Final"
+    elif num_teams_remaining == 2:
+        return "Championship"
     else:
-        current_week = scores_df.shape[1]
-    
-    print(f"Current week: {current_week}")
-    print(f"Regular season games: {reg_season_count}")
-    print(f"Playoff teams: {num_playoff_teams}")
-    print(f"Total teams: {len(teams)}")
-    
-    # Calculate team statistics
-    team_stats = calculate_team_stats(teams, scores_df, current_week, reg_season_count)
-    
-    # Determine how many regular season games remain
-    completed_reg_games = min(current_week - 1, reg_season_count)
-    remaining_reg_games = max(0, reg_season_count - completed_reg_games)
-    
-    print(f"Regular season games completed: {completed_reg_games}")
-    print(f"Regular season games remaining: {remaining_reg_games}")
+        return "Champion"
 
-    # After regular season is complete
-    if current_week > reg_season_count:
-        final_placements, placement_counts, round_matchups, playoff_teams = simulate_playoffs(
-            teams, team_stats, current_week, reg_season_count, 
-            num_playoff_teams, num_simulations=1000
-        )
-        
-        playoff_summary_df = create_playoff_summary_dataframes(
-            playoff_teams, final_placements, placement_counts, 
-            1000, num_playoff_teams
-        )
-        
-        print(playoff_summary_df)
-        
-        # Optionally display predicted matchups
-        display_predicted_matchups(round_matchups, 1000)
-    
-    # # Run Monte Carlo simulation
-    # print("Running Monte Carlo simulation for remaining regular season...")
-    # final_records, playoff_makes, last_place_finishes, seed_counts = simulate_remaining_season(
-    #     teams, team_stats, current_week, reg_season_count, num_playoff_teams, num_simulations=1000
-    # )
-    
-    # # Create summary dataframes
-    # summary_df, seed_df = create_summary_dataframes(
-    #     team_stats, final_records, playoff_makes, last_place_finishes, seed_counts, num_playoff_teams, 1000, len(teams), reg_season_count
-    # )
-    
-    # # Sort by playoff chances
-    # summary_df = summary_df.sort_values('Playoff_Chance_Pct', ascending=False).reset_index(drop=True)
-    
-    # # Sort seed_df by playoff chances (using the new column)
-    # seed_df = seed_df.sort_values('Chance of Making Playoffs', ascending=False).reset_index(drop=True)
-    
-    # # Display results
-    # print("\n" + "="*80)
-    # print("FANTASY FOOTBALL PLAYOFF PREDICTIONS")
-    # print("="*80)
-    
-    # print(f"\nSUMMARY - Regular Season Playoff Predictions:")
-    # print("(Based on regular season performance only)")
-    # display_cols = ['Team', 'Current_Record', 'Current_Win_Pct', 'Total_Points_For', 'Playoff_Chance_Pct', 'Last_Place_Chance_Pct', 'Expected_Final_Record', 'Most_Likely_Record']
-    # print(summary_df[display_cols].to_string(index=False, float_format='%.1f'))
-    
-    # print(f"\nSEED PROBABILITIES (All positions and playoff chances):")
-    # print("(Values represent percentage chance of finishing in each position)")
-    
-    # # Show first 8 place columns plus playoff chance column
-    # display_cols = ['Team']
-    # for i in range(1, min(9, len(teams) + 1)):
-    #     place_suffix = get_ordinal_suffix(i)
-    #     display_cols.append(f'{i}{place_suffix} Place')
-    # display_cols.append('Chance of Making Playoffs')
-    
-    # available_cols = [col for col in display_cols if col in seed_df.columns]
-    # print(seed_df[available_cols].to_string(index=False, float_format='%.1f'))
 
-    # # After getting your league data
-    # weekly_playoff_df = calculate_playoff_chances_by_week(
-    #     teams, scores_df, reg_season_count, num_playoff_teams, current_week
-    # )
-    # print("\nWeekly Playoff Chances:")
-    # print(weekly_playoff_df)
+def build_bracket_slots(num_playoff_teams):
+    """Standard fixed single-elimination seeding order, e.g. [1, 8, 4, 5, 2, 7,
+    3, 6] for 8 teams - adjacent pairs are round-1 matchups, and winners of
+    adjacent pairs always meet in the next round (same bracket-tree structure
+    as an NCAA-style bracket). Byes go to the top seeds when num_playoff_teams
+    isn't a power of 2 (returned as None in that slot).
 
-    # # Or use the integrated function for full output
-    # weekly_df = add_weekly_analysis_to_main(
-    #     teams, scores_df, reg_season_count, num_playoff_teams, current_week
-    # )
-    # print()
-    # print(weekly_df)
+    Verified against three real Pennoni Younglings brackets (2023-2025,
+    data/leagues/*.xlsx "Playoff Results" sheet): round 1 is 2v7/3v6/4v5 with
+    a bye to the 1-seed, round 2 is (1-seed or its bye-winner) vs the 4v5
+    winner, and the 2v7 winner vs the 3v6 winner - exactly what this
+    recursive construction produces for 7 teams.
+    """
+    bracket_size = 1
+    while bracket_size < num_playoff_teams:
+        bracket_size *= 2
 
-    # num_teams = len(teams)
+    order = [1]
+    size = 1
+    while size < bracket_size:
+        size *= 2
+        order = [seed for s in order for seed in (s, size + 1 - s)]
 
-    # schedules = []
-    # for team in league.teams:
-    #     schedule = [opponent.team_name for opponent in team.schedule]
-    #     schedules.append(schedule)
-    # # print(current_week)
-    # schedules_df = pd.DataFrame(schedules, index=team_names)
+    return [seed if seed <= num_playoff_teams else None for seed in order]
 
-    # leagueName = league.settings.name
-    # fileName = leagueName + " " + str(year)
-    # fileName = f"{LEAGUES_DIR}/{fileName}.xlsx"
-    # lpi_df = pd.read_excel(fileName, sheet_name="Louie Power Index", index_col=0)  # Team names as index
 
-    # analyze_remaining_schedule(team_stats, schedules_df, lpi_df, current_week, reg_season_count)
+def simulate_playoff_bracket(teams, team_stats, playoff_team_names, scores_df,
+                              reg_season_count, playoff_matchup_period_length=1,
+                              num_simulations=1000):
+    """Monte Carlo simulation of the fixed playoff bracket (see
+    build_bracket_slots), not the regular season.
 
-    # schedule_df = calculate_remaining_schedule_difficulty(team_stats, schedules_df, lpi_df, current_week, reg_season_count)
-    # print(schedule_df)
+    A round whose NFL week(s) have already been played uses the real result
+    (the same winner in every simulation - there's nothing left to simulate);
+    a future round is simulated from each team's avg_score/score_std, the same
+    model simulate_from_week uses for the regular season. ESPN's own API has
+    no data for a round until the previous one finishes (it only materializes
+    a round's matchups once the prior round's results are in), so the bracket
+    has to be built here rather than read from ESPN.
 
-    # display_betting_odds(seed_df, num_teams, team_stats)
-    # Save to Excel if desired
-    # try:
-    #     with pd.ExcelWriter('fantasy_predictions.xlsx') as writer:
-    #         summary_df.to_excel(writer, sheet_name='Summary', index=False)
-    #         seed_df.to_excel(writer, sheet_name='Seed_Probabilities', index=False)
-    #     print(f"\nResults saved to 'fantasy_predictions.xlsx'")
-    # except:
-    #     print(f"\nCould not save Excel file - results displayed above")
-    # summary_df = (
-    #     summary_df.sort_values('Playoff_Chance_Pct', ascending=False)
-    #             .reset_index(drop=True)
-    #             .set_index("Team")
-    # )
+    Args:
+        teams: list of ESPN Team objects (for .scores)
+        team_stats: dict from calculate_team_stats_for_week (avg_score, score_std)
+        playoff_team_names: team names in seed order, seed 1 first
+        scores_df: DataFrame of every team's scores (0-indexed weeks as columns)
+        reg_season_count: number of regular-season weeks
+        playoff_matchup_period_length: NFL weeks per playoff round (usually 1)
+        num_simulations: number of Monte Carlo simulations
 
-    # seed_df = (
-    #     seed_df.sort_values('Chance of Making Playoffs', ascending=False)
-    #         .reset_index(drop=True)
-    #         .set_index("Team")
-    # )
-    
-    return summary_df, seed_df
+    Returns:
+        (advance_counts, championship_counts, round_names, total_rounds)
+        advance_counts[team_name][round_num] = sims where that team was still
+        alive entering that round (1-indexed); championship_counts[team_name]
+        = sims where that team won it all; round_names[round_num] = display
+        name for that round.
+    """
+    num_playoff_teams = len(playoff_team_names)
+    team_by_name = {t.team_name: t for t in teams}
+    slots = build_bracket_slots(num_playoff_teams)
+    bracket_size = len(slots)
+    total_rounds = bracket_size.bit_length() - 1  # log2(bracket_size)
+
+    # Round names: round 1 uses the real (non-bye-padded) team count, every
+    # later round is a power of 2 (byes only ever exist in round 1).
+    round_names = {1: get_round_name(num_playoff_teams)}
+    for r in range(2, total_rounds + 1):
+        round_names[r] = get_round_name(bracket_size // (2 ** (r - 1)))
+
+    completed_weeks = week_utils.completed_weeks(scores_df)
+
+    advance_counts = {name: [0] * (total_rounds + 1) for name in playoff_team_names}
+    championship_counts = {name: 0 for name in playoff_team_names}
+
+    for _ in range(num_simulations):
+        current = [playoff_team_names[s - 1] if s is not None else None for s in slots]
+        for round_num in range(1, total_rounds + 1):
+            for name in current:
+                if name is not None:
+                    advance_counts[name][round_num] += 1
+
+            week_start = reg_season_count + (round_num - 1) * playoff_matchup_period_length
+            week_end = week_start + playoff_matchup_period_length - 1  # 0-indexed, inclusive
+            round_played = completed_weeks >= week_end + 1
+
+            next_round = []
+            for i in range(0, len(current), 2):
+                team_a, team_b = current[i], current[i + 1]
+                if team_a is None:
+                    next_round.append(team_b)
+                    continue
+                if team_b is None:
+                    next_round.append(team_a)
+                    continue
+
+                if round_played:
+                    team_a_obj, team_b_obj = team_by_name[team_a], team_by_name[team_b]
+                    score_a = sum(team_a_obj.scores[week_start:week_end + 1])
+                    score_b = sum(team_b_obj.scores[week_start:week_end + 1])
+                else:
+                    stats_a, stats_b = team_stats[team_a], team_stats[team_b]
+                    score_a = sum(max(0, np.random.normal(stats_a['avg_score'], stats_a['score_std']))
+                                  for _ in range(playoff_matchup_period_length))
+                    score_b = sum(max(0, np.random.normal(stats_b['avg_score'], stats_b['score_std']))
+                                  for _ in range(playoff_matchup_period_length))
+
+                # Real ties are vanishingly rare; fall back to the better
+                # seed, same as ESPN's own playoff seed tie-rule.
+                if score_a == score_b:
+                    winner = team_a if playoff_team_names.index(team_a) < playoff_team_names.index(team_b) else team_b
+                else:
+                    winner = team_a if score_a > score_b else team_b
+                next_round.append(winner)
+
+            current = next_round
+
+        championship_counts[current[0]] += 1
+
+    return advance_counts, championship_counts, round_names, total_rounds
+
+
+def create_playoff_bracket_summary(playoff_team_names, advance_counts, championship_counts,
+                                    round_names, total_rounds, num_simulations):
+    """One row per playoff team: % chance of reaching each round beyond the
+    first (every playoff team is in round 1 by definition) plus the overall
+    championship probability, sorted by that probability descending.
+    """
+    rows = []
+    for name in playoff_team_names:
+        row = {'Team': name}
+        for round_num in range(2, total_rounds + 1):
+            pct = (advance_counts[name][round_num] / num_simulations) * 100
+            row[f'Reached {round_names[round_num]}'] = round(pct, 1)
+        championship_pct = (championship_counts[name] / num_simulations) * 100
+        row['Championship_Probability'] = round(championship_pct, 1)
+        row['Championship_Odds'] = convert_probability_to_odds(championship_pct)['American']
+        rows.append(row)
+
+    summary_df = pd.DataFrame(rows)
+    summary_df = summary_df.sort_values('Championship_Probability', ascending=False).reset_index(drop=True)
+    return summary_df
 
 # Global variables for settings
 reg_season_count = 17  # Default, will be updated from API
@@ -1430,6 +1064,3 @@ def run_simulation_with_data(teams, scores_df, reg_season_count, num_playoff_tea
     # print(summary_df)
     
     return summary_df, seed_df
-
-if __name__ == "__main__":
-    summary_df, seed_df = main()
